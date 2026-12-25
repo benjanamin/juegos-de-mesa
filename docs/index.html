@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#2b1d1a">
+<title>Juegos de mesa en español</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icono.svg"><link rel="apple-touch-icon" href="icono.png">
+<style>
+@font-face{font-family:Londrina;font-weight:900;font-display:swap;src:url(four-souls/fuentes/londrina-900.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400 900;font-display:swap;src:url(four-souls/fuentes/nunito-400-900.woff2) format("woff2")}
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;background:#2b1d1a;color:#f4ede6;font:16px/1.5 Nunito,system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:28px 16px calc(40px + env(safe-area-inset-bottom))}
+h1,h2{font-family:Londrina,"Arial Narrow",Impact,sans-serif;font-weight:900;line-height:1;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.6rem,12vw,4.2rem);text-shadow:0 4px 0 #120b09}h1+p{color:#d3bfb4;margin:10px 0 26px;font-size:1.05rem}
+.juegos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
+.juego{display:block;color:#1a1412;text-decoration:none;background:#e9e6e1;border:3px solid #120b09;border-radius:14px 17px 12px 16px;overflow:hidden;box-shadow:0 5px 0 #120b09}
+.juego:active{transform:translateY(3px);box-shadow:0 2px 0 #120b09}.juego:focus-visible{outline:3px solid #f3dd62;outline-offset:3px}
+.arte{position:relative;height:220px;background:#5a3b2e;border-bottom:3px solid #120b09;overflow:hidden}
+.arte img{position:absolute;width:150px;left:50%;margin-left:-75px;top:26px;border-radius:9px;box-shadow:0 0 0 3px #120b09}
+.arte img:nth-child(1){transform:rotate(-13deg) translate(-86px,8px)}.arte img:nth-child(2){transform:rotate(13deg) translate(86px,8px)}
+.txt{padding:16px 18px 18px}.txt h2{font-size:2.1rem}.txt p{margin:8px 0 0;color:#40352f}
+.pie{color:#d3bfb4;font-size:.93rem;margin-top:30px}
+</style></head><body><main>
+<h1>Juegos de mesa</h1><p>Cartas y reglas en español</p>
+<div class="juegos">
+<a class="juego" href="four-souls/"><div class="arte"><img src="four-souls/img/755.webp" alt=""><img src="four-souls/img/20.webp" alt=""><img src="four-souls/img/67.webp" alt=""></div><div class="txt"><h2>Four Souls</h2><p>The Binding of Isaac. Busca o escanea cartas, aprende a jugar y practica la pila.</p></div></a>
+</div>
+<p class="pie">Ayuda no oficial, hecha por fans. Cada juego y sus ilustraciones pertenecen a sus autores.</p>
+</main><script>navigator.serviceWorker?.register('sw.js').catch(() => {})</script></body></html>

@@ -1,0 +1,390 @@
+0|↷: Juega una carta de botín adicional este turno. Se puede hacer en el turno de cualquier jugador, en respuesta a cualquier acción.
+3|↷: Juega una carta de botín adicional este turno.
+4|Si controlas esta carta al comenzar la partida, vas primero.
+11|Al comenzar la partida, mira las 3 primeras cartas del mazo de tesoros y elige una. Se convierte en tu objeto inicial y gana Eterno. Pon el resto en el fondo del mazo de tesoros.
+15|Al final de tu turno, recarga hasta 1 personaje.
+23|Al comenzar la partida, mira las 3 primeras cartas del mazo de tesoros y elige una. Se convierte en tu objeto inicial y gana Eterno.
+24|Al comenzar la partida, mira las 3 primeras cartas del mazo de tesoros y elige una. Se convierte en tu objeto inicial y gana Eterno. Pon el resto en el fondo del mazo de tesoros.
+25|↷: Juega una carta de botín adicional este turno.
+26|Comienzas la partida con 2 cartas de botín adicionales.
+28|↷: Juega una carta de botín adicional este turno. Al comenzar la partida, mira las 3 primeras cartas del mazo de tesoros y elige una. Se convierte en tu objeto inicial y gana Eterno. Pon el resto en el fondo del mazo en cualquier orden.
+40|// (otra cara)
+41|No comiences la partida con esta cara hacia arriba.
+42|↷: Elige una opción:
+43|•Juega una carta de botín adicional este turno.
+44|•Pon un objeto de la tienda en el descarte.
+46|Mientras controles 1 o 2 almas, tienes +1 de ataque. Si controlas 3 o más, tienes +2 de ataque en su lugar.
+55|↷: Juega una carta de botín adicional este turno.
+60|↷: Juega una carta de botín adicional este turno.
+62|↷: Juega una carta de botín adicional este turno.
+64|↷: Juega una carta de botín adicional este turno.
+66|↷: Elige a otro jugador. Revela su mano. Elige una carta de botín de su mano que no sea baratija ni emboscada. Hasta el final del turno, puedes jugar una copia de ella sin gastar una jugada de botín.
+68|↷: Recarga un objeto eterno. Se puede hacer en el turno de cualquier jugador, en respuesta a cualquier acción.
+70|↷: Juega una carta de botín adicional este turno.
+73|↷: Elige a un jugador. Te da una carta de botín.
+75|↷: Juega una carta de botín adicional este turno.
+77|↷: Juega una carta de botín adicional este turno.
+79|En las votaciones, puedes votar una vez más.
+81|↷: Juega una carta de botín adicional este turno.
+83|↷: Juega 1 carta de botín adicional este turno.
+85|↷: Voltea un objeto eterno que controles, si puedes, y luego recárgalo.
+88|↷: Puedes jugar hasta x cartas de botín adicionales este turno, donde x es el número de almas que controlas.
+91|↷: Juega una carta de botín adicional este turno.
+92|↷: Juega una carta de botín adicional este turno.
+94|↷: Juega una carta de botín adicional este turno.
+96|↷: Juega una carta de botín adicional este turno.
+98|↷: Juega una carta de botín adicional este turno.
+100|↷: Juega una carta de botín adicional este turno.
+102|↷: Juega una carta de botín adicional este turno.
+105|↷: Elige una tirada de dado. Quien la controla vuelve a tirar.
+106|Al final de tu turno, recarga esta carta.
+107|-Eterno-
+108|↷: Elige a un jugador o monstruo. Previene la próxima vez que fuera a recibir daño este turno.
+109|↷: Mira las 5 primeras cartas de un mazo. Devuélvelas en cualquier orden.
+110|(No se puede destruir ni poner en el descarte.)
+111|↷: Suma o resta 1 a una tirada.
+112|•Roba 1¢ a otro jugador.
+113|•Mira la primera carta de un mazo.
+114|•Descarta una carta de botín y luego saquea 1.
+115|Cada vez que recibas daño, recarga esta carta.
+116|Al comienzo de tu turno, pon la primera carta de un mazo en el descarte.
+117|↷: Pon la primera carta de un descarte encima de su mazo.
+118|↷: Elige a un jugador o monstruo. Gana +1 de ataque hasta el final del turno.
+119|Cada vez que mueras, después de pagar la penalización, gana +1 tesoro.
+120|•Mira la mano de un jugador. Puedes cambiar una carta de tu mano por una de la suya.
+121|•Saquea 1 y luego pon una carta de tu mano encima del mazo de botín.
+122|↷: Pon un contador en esta carta.
+123|$: Quita 1 contador de esta carta: Suma 1 a una tirada.
+125|$: Quita 5 contadores de esta carta: Se convierte en un alma y pierde todas sus habilidades.
+126|↷: Cancela un ataque. Ese jugador puede atacar una vez más este turno.
+127|↷: Elige a un jugador. La próxima vez que fuera a morir este turno, prevenlo. Si es su turno, cancela todo lo que no se haya resuelto y termínalo.
+128|↷: Elige a un jugador y tira un dado: ese jugador gana ¢ igual al resultado.
+129|•Descarta tu mano y luego saquea tantas cartas como hayas descartado.
+130|•Pon en el descarte un monstruo que no esté siendo atacado o un objeto de la tienda.
+131|Cada vez que un jugador saque un 6, gana 2¢.
+132|Cada vez que muera otro jugador, saquea 1.
+133|Cada vez que recibas daño, elige una opción:
+135|•Saquea 1 y luego descarta una carta de botín.
+137|↷: Saquea 2 y luego descarta 1 carta de botín.
+138|$: Paga 3¢: Juega una carta de botín adicional este turno.
+141|↷: Pon un contador de huevo en un jugador o monstruo, o quítale uno.
+142|Cada vez que muera un jugador o monstruo con contadores de huevo, cada jugador sin contador de huevo saquea tantas cartas como contadores de huevo tuviera.
+143|Cada vez que hagas daño de combate, tira un dado:
+145|Cada vez que mates a un monstruo, elige a otro jugador. Tú y ese jugador saquean 1 cada uno.
+146|↷: Elige a un jugador no activo. La próxima vez que el jugador activo declare un ataque este turno, el jugador elegido debe hacer una tirada de ataque después de cada tirada de ataque del jugador activo en ese ataque. Si el monstruo muere en ese ataque, el jugador elegido también gana las recompensas.
+147|↷: Destruye un objeto. Si lo controlaba un jugador, ese jugador puede robar un objeto de la tienda.
+148|Al final de tu turno, tira un dado:
+149|4-6: Recarga esta carta.
+150|Al comienzo de tu turno, pon un contador en esta carta.
+151|Tienes +1 de vida por cada contador en esta carta.
+152|Al final de tu turno, si esta carta tiene 3 o más contadores, quítalos todos y saquea 3.
+155|Al final de tu turno, saquea 1 y descarta una carta de botín.
+156|Cada vez que mates a un monstruo, saquea 1.
+157|$: Descarta una carta de botín: Elige una opción:
+158|•Cancela tu ataque contra un monstruo.
+160|$: Descarta 2 cartas de botín: Cancela la habilidad ↷ o $ de un objeto, o un botín que se esté jugando.
+161|Cada vez que recibas daño, pon un contador en esta carta.
+162|$: Quita 2 contadores de esta carta: Un monstruo recibe -1 de evasión hasta el final del turno.
+163|Puedes atacar una vez más en tu turno.
+164|Cada vez que mates a un monstruo, gana +1 de vida hasta el final del turno.
+165|$: Quita un contador de esta carta: Elige un monstruo. Su ataque pasa a ser 1.
+166|$: Quita 2 contadores de esta carta: Haz 1 de daño a hasta 2 monstruos o jugadores.
+167|Cada vez que mueras, después de pagar la penalización, voltea tu personaje si puedes y luego recárgalo. Descarta tu mano y saquea 3.
+168|Cuando comience tu turno, elige un objeto de la tienda. Esta carta gana las habilidades de ese objeto hasta el final del turno.
+169|Cuando termine tu turno, elige un objeto de la tienda. Esta carta gana las habilidades de ese objeto hasta el comienzo de tu próximo turno. Recarga esta carta.
+170|Cada vez que mueras, elige a otro jugador. Ese jugador muere.
+171|No pierdes ¢ ni descartas cartas de botín al pagar la penalización por muerte.
+172|↷: Elige un monstruo que esté siendo atacado. Cúralo por completo y luego haz a otro monstruo tanto daño como vida se haya curado así. Si no es tu turno, cancela el ataque y el jugador activo puede atacar una vez más este turno.
+173|↷: Cada uno de los demás jugadores puede elegir ganar 1¢. Gana 1¢, y 1¢ más por cada jugador que lo haya hecho.
+174|Los objetos de la tienda que compres cuestan 3¢ menos.
+175|↷: Destruye un objeto que controles. Si lo haces, pon un contador en esta carta.
+176|Tienes +1 de ataque por cada 2 contadores en esta carta.
+177|No recibes daño de combate en las tiradas de ataque de 1.
+178|↷: Cancela la habilidad disparada de un monstruo o de un objeto no eterno.
+179|↷: Gana +1 tesoro. La próxima vez que termine tu turno, destruye un objeto que controles.
+180|↷: Voltea este objeto.
+181|Cuando esta carta se voltee a esta cara, saquea 1.
+182|(No se puede destruir ni poner en el descarte.)
+183|Este objeto puede ser atacado.
+184|Cuando esta carta llegue a 0 de vida, el jugador que la ataca gana su recompensa y luego la volteas. Ese jugador puede atacar una vez más este turno.
+186|↷: Elige una tirada de dado. Quien la controla vuelve a tirar, pero con 2 dados. Luego elige a otro jugador, y ese jugador elige cuál de los dos es el resultado.
+187|Esta carta comienza en el nivel 6.
+188|Si esta carta está por encima del nivel 0, en vez de pagar la penalización por muerte, baja un nivel.
+189|Nivel 2+: Puedes jugar una carta de botín adicional en tu turno.
+190|Nivel 4+: Al final de tu turno, descarta una carta de botín y saquea 2.
+191|Cada vez que declares un ataque, recarga tu personaje y saquea 1.
+192|Cada vez que ganes o te den un alma, esta carta sube un nivel.
+193|Nivel 1+: Tienes +1 de ataque en tu primera tirada de ataque de cada turno.
+194|Nivel 2+: La primera vez que actives tu personaje en cada ronda, recárgalo.
+195|Nivel 3+: Previene la primera vez que fueras a recibir daño en cada turno.
+196|Cada vez que ganes recompensas por matar monstruos, elige a otro jugador. También gana las recompensas.
+197|Cada vez que otro jugador gane recompensas por matar monstruos, tú también ganas la mitad, redondeando hacia abajo.
+198|Tienes +1 de vida mientras no sea tu turno.
+199|"¿O sí...?"
+200|Cada vez que muera un monstruo o un jugador, puedes recargar un objeto.
+201|Al comienzo de tu turno, puedes revelar la primera carta del mazo de botín. Si no es baratija ni emboscada, cada jugador puede jugar una copia de ella sin gastar una jugada de botín.
+202|Al comienzo de tu turno, puedes recargar todos los objetos que controle otro jugador. Hasta el final del turno, puedes activar sus objetos como si los controlaras tú. Al final de tu turno, ese jugador saquea 2.
+203|Cuando comience tu turno, elige un objeto eterno que controle otro jugador. Esta carta gana todas las habilidades de ese objeto hasta el comienzo de tu próximo turno.
+204|↷: Voltea una tirada de dado. (Pasa a ser 7 menos el resultado actual.)
+205|↷: Copia un botín que se esté jugando y que no sea baratija ni emboscada.
+206|Cada vez que saques el mismo resultado dos veces seguidas en uno de tus turnos, pon un contador en esta carta.
+207|Cada vez que mueras, quita la mitad de los contadores de esta carta, redondeando hacia abajo.
+208|Tienes +1 de vida por cada 2 contadores en esta carta.
+209|↷: Resta 1 a una tirada.
+211|Cada vez que muera otro jugador, recarga esta carta.
+212|Al comienzo de tu turno, cada jugador saquea 1.
+213|↷: Elige a un jugador. Pone una carta de botín al azar de su mano debajo de esta carta. Hasta el final del turno, puedes jugar esa carta de botín sin gastar una jugada de botín.
+214|↷: Pon un contador de recompensa en un monstruo.
+215|Los monstruos con un contador de recompensa tienen -1 de evasión.
+216|Cada vez que muera un monstruo con un contador de recompensa, gana 3¢.
+217|↷: Cada jugador vota por un monstruo o jugador. Cada monstruo o jugador con más votos, o empatado con más votos, recibe 1 de daño.
+218|Al final de tu turno, cada uno de los demás jugadores saquea 2.
+219|↷: Da esta carta a otro jugador y tira un dado:
+220|1-4: Cada jugador saquea 1.
+221|5-6: Descarta 2 cartas de botín y luego cada jugador que controle un personaje llamado Johnny saquea 2.
+222|↷: Cambia en 1 un número del texto de efecto de una carta en juego o de un botín que se esté jugando, hasta el final del turno. El número no puede bajar de 1 ni subir de 6.
+223|•Pon un contador en esta carta.
+224|•Quita cualquier número de contadores de esta carta. Gana +1 de ataque en tu próxima tirada de ataque de este turno por cada contador quitado así.
+225|•Quita cualquier número de contadores de esta carta. Suma 1 a una tirada por cada contador quitado así.
+226|Esta carta comienza con 3 contadores.
+227|Cada vez que mates a un monstruo, pon 2 contadores en esta carta.
+228|$: Quita un contador de esta carta: Elige una opción:
+229|•Suma 1 a tu tirada. •Gana 3¢.
+230|Cada vez que muera un monstruo o un jugador, pon un contador en esta carta.
+231|$: Quita 10 contadores de esta carta: El jugador activo juega un turno extra después de este.
+232|Las recompensas de los monstruos que no sean jefes se duplican en tu turno.
+233|↷: Si es tu turno, pon un monstruo que no esté siendo atacado en el fondo del mazo de monstruos.
+234|↷: Cancela la habilidad ↷ o $ de un objeto, o un botín que se esté jugando. Esta carta pierde todas sus habilidades, excepto Eterno, hasta la próxima vez que termine tu turno.
+235|•Copia un botín que esté jugando otro jugador, que no sea baratija ni emboscada y que no se haya copiado ya este turno.
+236|•Pon en el descarte un monstruo que no esté siendo atacado.
+237|•Previene el próximo 1 de daño que fueras a recibir este turno.
+238|Al comienzo de tu turno, tira un dado:
+239|1-2: Quita todos los contadores de esta carta.
+240|3-4: Pon un contador de vida en esta carta.
+241|5-6: Pon un contador de ataque en esta carta.
+242|Cuando declares un ataque contra un monstruo, puedes darle +1 de vida y +1 de ataque hasta el final del turno. Si lo haces, puedes elegir a otro jugador, que puede unirse a ti en el ataque. Si ese monstruo muere este turno, cada jugador que le haya hecho una tirada de ataque este turno pone un contador de vida en un objeto que controle y que no tenga uno.
+243|Si fueras a saquear, saquea esa cantidad +1 en su lugar.
+244|Cuando comience tu turno, descarta tu mano.
+245|↷: Da una carta de botín a otro jugador. Si lo haces, mira las 2 primeras cartas del mazo de botín. Devuélvelas en cualquier orden y luego saquea 1.
+246|Cada vez que un jugador saque un 4, recarga esta carta.
+247|-Eterno, Guppy-
+248|↷: Si mataste a un monstruo o jugador este turno, elige una opción que no se haya elegido:
+249|•Saquea 3. •Gana 7¢.
+250|•Pon un contador de vida o de ataque en tu personaje.
+251|•Retira este objeto de la partida y gana +1 tesoro. Pon un contador de Eterno en él y juega un turno extra después de este.
+252|Cada vez que un jugador saque un 1, saquea 1.
+253|Cada vez que un jugador fuera a sacar un 1, puedes obligarlo a volver a tirar.
+254|Cada vez que un jugador saque un 2, puedes intercambiar un objeto no eterno que controles por uno no eterno que controle ese jugador.
+255|Cada vez que un jugador saque un 2, puedes recargar un objeto.
+256|Cada vez que un jugador saque un 3, puedes poner la primera carta del mazo de monstruos en un espacio de monstruo que no esté siendo atacado.
+257|Cada vez que un jugador saque un 4, debe darte una carta de botín.
+258|Cada vez que un jugador saque un 4, puedes saquear 1 y luego descartar una carta de botín.
+259|Cada vez que un jugador saque un 6, puedes hacerle 1 de daño.
+260|Saquea +1 en tu paso de saqueo.
+261|Cada vez que un jugador saque un 5, puedes poner en el descarte un monstruo que no esté siendo atacado y reemplazarlo por la primera carta del mazo de monstruos.
+262|Cada vez que un jugador saque un 5, gana 3¢.
+263|Cada vez que un jugador saque un 6, revela la primera carta de cualquier mazo. Devuélvela o ponla en el descarte.
+264|Cada vez que un jugador saque un 3, puedes mirar su mano y robarle una carta de botín.
+265|+1 de vida
+266|Tienes +1 a las tiradas de ataque.
+267|Puedes jugar una carta de botín adicional en tu turno.
+268|Tienes +1 de ataque en la primera tirada de ataque de cada turno.
+269|Cada vez que recibas daño, puedes recargar tu personaje.
+270|+1 de ataque
+271|Cada vez que hagas daño de combate a un monstruo, haz 1 de daño a otro jugador.
+272|Cada vez que saques un 6 en una tirada de ataque, haz 1 de daño a cada uno de los demás jugadores.
+273|Puedes mirar la primera carta del mazo de tesoros en cualquier momento de tu turno.
+274|Puedes comprar una vez más en tu turno.
+275|Tienes +1 de ataque en tu primera tirada de ataque de cada turno.
+276|Al comienzo de tu turno, elige a un jugador al azar. Ese jugador destruye un objeto que controle.
+277|El daño que fueras a recibir se reduce a 1.
+278|Al final de tu turno, puedes descartar cualquier número de cartas de botín y luego saquear tantas como hayas descartado así.
+279|Al final de tu turno, mira las 4 primeras cartas del mazo de tesoros. Devuélvelas en cualquier orden.
+280|Al final de tu turno, mira las 4 primeras cartas del mazo de botín. Devuélvelas en cualquier orden.
+281|Al final de tu turno, mira las 4 primeras cartas del mazo de monstruos. Devuélvelas en cualquier orden.
+282|Cada vez que recibas daño, saquea 1.
+283|La primera vez que recibas daño en cada turno, puedes recargar un objeto.
+284|Cada vez que recibas daño, pon tantos contadores en esta carta como daño hayas recibido. Luego, si tiene 6 o más, quita 6 contadores y gana +1 tesoro.
+285|Cada vez que mueras, antes de pagar la penalización, gana 8¢.
+286|Cada vez que mueras, antes de pagar la penalización, saquea 3.
+287|Los demás jugadores no pueden jugar cartas de botín ni activar objetos en tu turno.
+288|Los objetos de la tienda que compres cuestan 5¢ menos.
+289|Si otro jugador fuera a pagar la penalización por muerte, tú eliges qué objeto destruye y ganas las cartas de botín y los ¢ que perdería.
+290|Cada vez que actives un objeto, gana 1¢.
+291|Cada vez que muera un monstruo, gana 3¢.
+292|Al final de tu turno, si tienes 0¢, gana 6¢.
+293|Al final de tu turno, si tienes 0 cartas de botín en la mano, saquea 2.
+294|Al final de tu turno, si tienes 8 o más cartas de botín en la mano, saquea 2.
+295|Al comienzo de tu turno, puedes poner cualquier número de objetos de la tienda en el descarte.
+299|Mientras tengas 0 cartas de botín en la mano, tienes +1 de ataque.
+300|Mientras tengas 0¢, tienes +1 a las tiradas de ataque.
+301|Si fueras a ganar cualquier cantidad de ¢, esta carta sube esa cantidad de niveles en su lugar.
+302|Nivel 1+: Tienes +2 a tu primera tirada de ataque de cada turno.
+303|Nivel 10+: Tienes +1 de ataque.
+304|Nivel 25+: Puedes atacar cualquier número de veces en tu turno.
+305|Cuando fueras a sacar un 1, puedes cambiar el resultado a un 6.
+306|Cada vez que recibas daño, tira un dado:
+307|1-3: Cada uno de los demás jugadores recibe 1 de daño.
+309|Cada vez que declares un ataque, tira un dado:
+312|Cada vez que fueras a morir, tira un dado:
+313|1-3: Previene la muerte. Si es tu turno, cancela todo lo que no se haya resuelto y termina tu turno.
+314|-Guppy-
+315|Este objeto comienza con 9 contadores.
+316|Si fueras a recibir daño mientras esta carta tiene contadores, quita esa cantidad de contadores y previene esa cantidad de daño.
+317|Los monstruos tienen +1 de evasión en tu turno.
+318|Cuando mueras, antes de pagar la penalización, da esta carta a otro jugador.
+319|Si fueras a recibir cualquier cantidad de daño, recibe esa cantidad +1 en su lugar.
+320|Si esta carta fuera a ser destruida, se convierte en un alma en su lugar.
+321|↷: Destruye esta carta. Si lo haces, tira un dado:
+324|3: Mata a un monstruo.
+327|6: Esta carta se convierte en un alma. Gánala.
+328|↷: Elige a un jugador. Hasta el final del turno, si fuera a saquear cualquier número de cartas, saquea el doble en su lugar.
+330|$: Quita 3 contadores de esta carta: Mata a un jugador o monstruo.
+332|↷: Resta hasta 2 a una tirada.
+333|↷: Suma hasta 2 a una tirada que no sea de ataque.
+334|↷: Suma 1 a una tirada.
+335|•Pon todos los monstruos que no estén siendo atacados en el fondo del mazo de monstruos.
+336|•Pon todos los objetos de la tienda en el fondo del mazo de tesoros.
+337|↷: Elige un monstruo. El jugador activo debe atacarlo este turno, si puede.
+338|↷: Pon una carta de monstruo del descarte que no sea evento encima del mazo de monstruos.
+339|↷: Renueva un objeto. (Destruye ese objeto y reemplázalo por la primera carta del mazo de tesoros.)
+340|↷: Tira un dado:
+347|↷: Pon la primera carta de cada mazo en el descarte.
+348|↷: Mira la primera carta de un mazo. Puedes ponerla en el fondo de ese mazo.
+349|↷: Saquea 1 y luego pon una carta de botín de tu mano encima del mazo de botín.
+350|↷: La próxima vez que un jugador fuera a saquear, saquea del descarte de botín en su lugar.
+351|↷: Elige un objeto pasivo no eterno. Esta carta se convierte en una copia de ese objeto hasta el final del turno.
+352|↷: Recarga otro objeto.
+353|↷: La próxima vez que juegues este turno una carta de botín que no sea baratija ni emboscada, cópiala.
+354|↷: Esta carta copia una habilidad ↷ de un objeto no eterno.
+355|↷: Elige un monstruo o jugador. La próxima vez que reciba daño este turno, ese daño se reduce a 1.
+358|↷: Previene el próximo 1 de daño que fueras a recibir este turno. Cuando previenes daño así, haz 1 de daño a otro jugador.
+359|↷: Intercambia esta carta por un objeto no eterno que controle otro jugador.
+361|Cada vez que un jugador saque un 1, puedes recargar esta carta.
+362|↷: Roba 3¢ a un jugador.
+363|↷: Elige a otro jugador. Róbale una carta de botín al azar.
+364|↷: Cambia el resultado de una tirada de dado a 1 o 6.
+365|↷: Elige un objeto no eterno. Esta carta se convierte en una copia de ese objeto. (El cambio es indefinido.)
+366|↷: Cada jugador da su mano al jugador a su izquierda.
+367|↷: Cada jugador vota por un objeto en juego. Destruye el objeto con más votos. Si hay empate, no ocurre nada.
+368|↷: Antes de tirar un dado, elige un número. Si la próxima tirada es ese número, saquea 3.
+373|↷: Destruye otro objeto y luego tira un dado:
+374|1-5: Destruye esta carta y saquea 2.
+375|6: Recarga esta carta.
+376|↷: Elige a un jugador. Ese jugador te da una carta de botín.
+377|
+378|↷: Paga 1 de vida. Si lo haces, elige a un jugador. Previene hasta 2 de daño la próxima vez que fuera a recibir daño este turno.
+379|Esta carta entra en juego desactivada.
+380|↷: Destruye esta carta. Si lo haces, roba un alma a otro jugador.
+381|↷: Destruye esta carta. Si lo haces, elige una opción:
+382|•Mata a un jugador o monstruo.
+383|•Destruye un objeto o un alma.
+384|↷: Destruye esta carta. Si lo haces, puedes jugar cualquier número de cartas de botín adicionales hasta el final del turno.
+385|↷: Destruye esta carta. Si lo haces, elige a un jugador. Renueva cada objeto que controle. (Destruye esos objetos y reemplaza cada uno por la primera carta del mazo de tesoros.)
+386|$: Quita un contador de esta carta: Previene el próximo 1 de daño que fueras a recibir este turno.
+387|$: Destruye 2 objetos que controles: Roba un objeto no eterno a cualquier jugador.
+388|$: Da otro objeto no eterno que controles a otro jugador: Gana 8¢.
+389|$: Paga 4¢: Recarga un objeto.
+390|$: Paga 10¢: Roba un objeto no eterno que controle un jugador.
+392|$: Paga 3¢: Tira un dado:
+394|Cada vez que un jugador fuera a sacar un 5, puedes obligarlo a volver a tirar.
+395|Al comienzo de tu turno, puedes mirar las 2 primeras cartas del mazo de tesoros.
+396|Puedes atacar hasta 99 veces en tu turno.
+397|No recibes daño de combate en las tiradas de ataque de 4.
+398|Cada vez que hagas daño de combate a un monstruo con una tirada de ataque de 6, haz 1 de daño a cada uno de los demás monstruos.
+399|Al final de tu turno, puedes recargar hasta 2 objetos que controles.
+400|Cada vez que hagas daño de combate a un monstruo, haz 1 de daño a cada uno de los demás monstruos.
+401|Al final de tu turno, descarta una carta de botín.
+402|↷: Revela las 4 primeras cartas del mazo de monstruos. Puedes poner una carta de evento revelada así en un espacio de monstruo que no esté siendo atacado. Pon el resto en el fondo del mazo en orden aleatorio.
+404|4-6: Mira la primera carta de un mazo.
+405|Cada vez que un jugador saque el mismo resultado dos veces seguidas en el mismo turno, recarga esta carta.
+407|•Destruye una maldición.
+408|•Cancela tu ataque.
+409|•Mata a un monstruo llamado Mom!, Mom's Heart! o It Lives!
+410|↷: Elige a un jugador y luego tira un dado:
+411|1-3: Duplica los ¢ que tiene.
+412|4-6: Ese jugador pierde todos sus ¢.
+413|↷: Hasta el final del turno, cada vez que un jugador saque un 1 o 2 en una tirada de ataque, haz 1 de daño a cada monstruo.
+414|↷: Destruye esta carta. Si lo haces, mata a un monstruo. Al final del turno, mata a todos los jugadores.
+415|$: Descarta una carta de botín: Pon la primera carta del mazo de monstruos en un espacio de monstruo que no esté siendo atacado.
+416|$: Paga 3¢: Puedes jugar hasta 2 cartas de botín adicionales este turno.
+417|+2 de ataque
+418|Cada vez que hagas daño de combate, haz 1 de daño a otro monstruo o jugador.
+419|Cada vez que saques el mismo resultado dos veces seguidas en tiradas de ataque del mismo turno, mata al monstruo que estás atacando.
+420|Cada vez que hagas daño, gana 1¢.
+421|Cada vez que mates a un monstruo o jugador, gana 2¢.
+422|El daño de combate que haces con tiradas de ataque de 6 aumenta en 3.
+423|Cuando saques un 1 en una tirada de ataque, termina tu turno. Cancela todo lo que no se haya resuelto.
+424|Si otro jugador declara un ataque contra un monstruo, puedes elegir a qué monstruo ataca.
+425|+2 de vida
+426|Cada vez que recibas daño, descarta una carta de botín.
+427|Cada vez que falles una tirada de ataque, tira un dado:
+429|Puedes sumar o restar 1 a cualquiera de tus tiradas que no sean de ataque.
+430|Al comienzo de tu turno, tira un dado: puedes cambiar el resultado de tu próxima tirada de este turno por este resultado.
+431|Al comienzo de tu turno, haz 1 de daño a un monstruo o jugador.
+432|+3 de ataque
+433|Cada vez que recibas daño, ¡mueres!
+434|Cada vez que un jugador saque un 2, puedes desactivar un objeto.
+435|Cada vez que un jugador saque un 1, puedes renovar un objeto que controle.
+436|Cuando fueras a morir en tu turno, destruye esta carta. Si lo haces, previene la muerte, cúrate por completo y cancela tu ataque. Puedes atacar una vez más este turno.
+437|Cada vez que otro jugador gane ¢, debe darte 1¢.
+438|Todos los demás jugadores juegan con la mano revelada.
+439|Tu personaje no se recarga en tu paso de recarga.
+440|↷: Cambia el resultado de una tirada de dado a 3.
+441|↷: Mira la primera carta de un mazo. Puedes ponerla en el descarte o devolverla encima.
+442|Cada vez que recibas daño, puedes recargar esta carta.
+443|↷: Suma hasta 2 a una tirada de ataque.
+444|•Cada jugador saquea 1.
+445|•Cada jugador gana 2¢.
+446|•Cada jugador recibe 1 de daño.
+447|↷: Elige a otro jugador. Te da una carta de botín; revélala y juégala si puedes. Esto no gasta una jugada de botín.
+448|↷: Revela las 6 primeras cartas del mazo de monstruos. Da las maldiciones reveladas al jugador o jugadores que elijas. Pon el resto en el fondo del mazo en cualquier orden.
+449|↷: Antes de tirar un dado, elige un número. Hasta el final del turno, cada vez que salga ese número, haz 1 de daño a un monstruo o jugador.
+450|↷: La próxima vez que un jugador fuera a tirar un dado, tira 4 dados en su lugar. Tú eliges cuál es el resultado.
+453|↷: Destruye esta carta. Si lo haces, cada jugador destruye un alma que controle.
+454|↷: Destruye esta carta. Si lo haces, elige a otro jugador. Te da la mitad de sus ¢ y de sus cartas de botín, redondeando hacia abajo, y luego te da un objeto.
+455|$: Descarta una carta de botín: Obliga a un jugador a descartar 2 cartas de botín.
+456|Cada vez que hagas daño a un monstruo, gana +1 de ataque hasta el final del turno.
+457|Cada vez que hagas tu primera tirada de ataque de tu turno, puedes cambiar el resultado a un 5.
+458|↷: Haz 1 de daño a un monstruo, a un jugador y a ti.
+459|Cuando ganes o compres esta carta, saquea 1.
+460|Cada vez que declares un ataque contra un monstruo, tira un dado:
+461|5-6: Ese monstruo recibe -1 de evasión hasta el final del turno.
+462|Cuando ganes o compres esta carta, destrúyela. Si lo haces, mira las 10 primeras cartas del mazo de tesoros y gana 1. Pon el resto en el fondo del mazo en orden aleatorio.
+463|Después de tu tercera tirada de ataque de cada turno, ganas +1 de ataque hasta el final del turno.
+464|Cuando ganes esta carta, busca en el mazo de botín hasta 2 cartas llamadas Bomb!. Revélalas, ponlas en tu mano y baraja el mazo.
+465|Si fueras a hacer cualquier cantidad de daño que no sea de combate, haz esa cantidad +1 en su lugar.
+466|$: Destruye esta carta: Elige cualquier número de jugadores. Mira las x primeras cartas del mazo de tesoros, donde x es el número de jugadores elegidos, y devuelve las que quieras encima o al fondo del mazo en cualquier orden. Gana +1 tesoro y luego cada jugador elegido gana +1 tesoro.
+467|↷: Elige un objeto desactivado en juego. No se recarga al comienzo del próximo turno de quien lo controla.
+468|Al comienzo y al final de tu turno, puedes poner un contador de huevo en un jugador o monstruo que no tenga uno.
+469|Cada vez que muera un jugador o monstruo con un contador de huevo, quítale sus contadores de huevo. Cada jugador sin contador de huevo gana 2¢ por cada uno quitado así.
+470|↷: Pon un contador de huevo en otro jugador.
+471|Los jugadores con contadores de huevo pueden ser atacados como si fueran monstruos con evasión 4+. Cuando muera un jugador con un contador de huevo, quítale todos y el jugador que lo mató saquea 1.
+472|$: Paga 5¢: Pon un contador de huevo en un jugador o monstruo.
+473|Los jugadores y monstruos con contadores de huevo ganan +1 de ataque por cada uno. Si ese jugador o monstruo muere, quítale todos sus contadores de huevo.
+474|Cada vez que fueras a hacer daño a un monstruo o jugador, tira un dado:
+475|4-5: Te curas 1 de vida.
+476|6: Suma 1 a ese daño.
+477|↷: Juega con la primera carta del mazo de botín revelada hasta el final del turno. Hasta entonces, puedes jugar esa primera carta. (Se aplican las reglas normales de momento y coste.)
+478|↷: Previene todo el daño que fueras a recibir hasta el final del turno. Cuando saques un 1-3 este turno, cancela todo lo que no se haya resuelto y termina el turno.
+479|Mientras controles otro objeto o alma llamado Cube of Meat o Ultra Flesh Kid!, tienes +1 de ataque.
+480|No recibes daño de combate en las tiradas de ataque de 2.
+481|Mientras controles otro objeto o alma llamado Cube of Meat o Ultra Flesh Kid!, tienes +1 de vida.
+482|No recibes daño de combate en las tiradas de ataque de 3.
+483|Mientras controles otro objeto o alma llamado Cube of Meat o Ultra Flesh Kid!, no recibes daño de combate en las tiradas de ataque de 4.
+484|Tienes +1 a la 1.ª, 3.ª y 5.ª tirada de ataque que hagas en cada turno.
+485|Cada vez que declares una compra, antes de elegir qué comprar, puedes mirar las 7 primeras cartas del mazo de tesoros y devolverlas en cualquier orden.
+486|↷: Destruye esta carta. Si lo haces, mira las 7 primeras cartas del mazo de tesoros. Gana 2 de ellas y pon el resto en el fondo del mazo en orden aleatorio.
+487|Previene la primera vez que fueras a recibir daño de combate en cada turno.
+488|Tienes +1 a la primera tirada de ataque que hagas en cada turno.
+489|Tienes +2 de ataque en el segundo ataque que hagas en cada turno.
+490|Tienes evasión 5+ y puedes ser atacado.
+491|En tu turno, los demás jugadores tienen evasión 5+ y pueden ser atacados.
+492|↷: Hasta el final del turno, cada jugador tiene evasión 4+ y puede ser atacado.
+493|Cada vez que un jugador muera a manos de otro jugador, saquea 1.
+494|$: Paga 1 de vida: Elige un monstruo. Previene la próxima vez que fuera a recibir daño este turno.
+495|
+496|Los monstruos tienen -1 de evasión en tu turno.
+497|Tus tiradas de ataque de 1 o 6 cuentan como fallos.
+498|Cada vez que un jugador saque un 2, puedes hacer 1 de daño a un monstruo o jugador.
+499|Al comienzo de tu turno, mira las 3 primeras cartas del mazo de tesoros y revela una. Esta carta se convierte en una copia de la revelada hasta el final del turno. Pon las cartas en el fondo del mazo en orden aleatorio.

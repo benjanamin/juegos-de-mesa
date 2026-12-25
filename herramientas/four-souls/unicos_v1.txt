@@ -1,0 +1,1480 @@
+0|↷: Play an additional loot card this turn. This can be done on any player's turn in response to any action.
+1|Starting item: The D6
+2|Starting item: Yum Heart
+3|↷: Play an additional loot card this turn.
+4|If you control this as the game starts, you go first.
+5|Starting item: Sleight of Hand
+6|Starting item: Book of Belial
+7|Starting item: Forever Alone
+8|Starting item: The Curse
+9|Starting item: Blood Lust
+10|Starting item: Lazarus' Rags
+11|When you start the game, look at the top 3 cards of the treasure deck and choose one. It becomes your starting item and gains eternal. Put the rest on the bottom of the treasure deck.
+12|Starting item: Incubus
+13|Starting item: The Bone
+14|Starting item: Lord of the Pit
+15|At the end of your turn, recharge up to 1 character.
+16|Starting item: Holy Mantle
+17|Starting item: Wooden Nickel
+18|Starting item: Void
+19|Starting item: Dark Arts
+20|Starting item: Gimpy
+21|Starting item: Infestation
+22|Starting item: Bag-o-Trash
+23|When you start the game look at the top 3 cards of the treasure deck, choose one, it becomes your starting item and gains eternal.
+24|When you start the game, look at the top 3 cards of the treasure deck and choose one. It becomes your starting item and gains eternal. Put the rest on the bottom of the treasure deck. foursouls.com
+25|↷: Play an additional loot card this turn. Are you sure you want me to die?
+26|You start the game with 2 additional loot cards.
+27|Starting item: Pink Proglottid
+28|↷: Play an additional loot card this turn. When you start the game, look at the top 3 cards of the treasure deck, choose one, it becomes your starting item and gains eternal. Put the rest on the bottom of the deck in any order.
+29|Starting item: Book of Virtues
+30|Starting item: Sibling Rivalry
+31|Starting item: Spindown Dice
+32|Starting item: Hypercoagulation
+33|Starting item: Bag of Crafting
+34|Starting item: Ceremonial Blade
+35|Starting item: IBS
+36|Starting item: Sumptorium
+37|Starting item: Berserk
+38|Starting item: Hemoptysis
+39|Starting item: Flip
+40|//
+41|Do not start the game with this side face up.
+42|↷: Choose one-
+43|•Play an additional loot card this turn.
+44|•Put a shop item into discard.
+45|Starting item: Glitch
+46|While you control 1 or 2 souls, you have +1 AT. If you control 3+ souls, you have +2 AT instead.
+47|Starting item: Soulbond
+48|Starting item: Gello
+49|Starting item: Keeper's Bargain
+50|Starting item: Abyss
+51|Starting item: Dead Weight
+52|Starting item: Lemegeton
+53|Starting item: Anima Sola
+54|Starting item: Classic Roller
+55|↷: Play an additional loot card this turn. "FUUUUUUUUUUUUU
+56|Starting item: Ball of Tumors
+57|Starting item: Ring of the Snake
+58|Starting item: Focus
+59|Starting item: Lollypop
+60|↷: Play an additional loot card this turn. "I do not care for hunky boys..."
+61|Starting item: Hunky Boys
+62|↷: Play an additional loot card this turn. "Bum-bo just remember another thing! There more Bum-bo!"
+63|Starting item: Strange Marble
+64|↷: Play an additional loot card this turn. "Follow Me!"
+65|Starting item: Possession
+66|↷: Choose another player. They reveal their hand. Choose a non-trinket, non-ambush loot card in their hand. Till end of turn, you may play a copy of it without using a loot play.
+67|Starting item: Is You
+68|↷: Recharge an eternal item. This can be done on any player's turn in response to any action.
+69|Starting item: Gravity
+70|↷: Play an additional loot card this turn. Yung Venuz is cool.
+71|Starting item: Pop Pop
+72|Starting item: Girlfriend
+73|↷: Choose a player. They give you a loot card. "It's a frightening world to be alone in."
+74|Starting item: Johnny's Knives
+75|↷: Play an additional loot card this turn. "I like rusty spoons. I like to touch them."
+76|Starting item: Rusty Spoons
+77|↷: Play an additional loot card this turn. The Last of the Order
+78|Starting item: Bow and Arrow
+79|While voting, you may vote an additional time.
+80|Starting item: Emergency Meeting!
+81|↷: Play an additional loot card this turn. "They betrayed me, they didn't keep their promise, they tricked me, and I don't care anymore."
+82|Starting item: Football
+83|↷: Play 1 additional loot card this turn. "That needs a nerf..." - Me!
+84|Starting item: The Real Left Hand
+85|↷: Flip an eternal item you control if able, then recharge it. "You're a soldier from the surface, are you not?
+86|Starting item: Polar Star
+87|Starting item: Spelunking Pack
+88|↷: You may play up to x additional loot cards this turn, where x is the number of souls you control. "Get in the box!"
+89|Starting item: Lil Steven
+90|Starting item: Berzerk
+91|↷: Play an additional loot card this turn. "BUM-BO WANT COIN!"
+92|↷: Play an additional loot card this turn. "Clubby spends most of his time collecting human skins to sell on the black market."
+93|Starting item: Club
+94|↷: Play an additional loot card this turn. "Life isn't easy when you're a 12 pound ball of tar."
+95|Starting item: Ball of Tar
+96|↷: Play an additional loot card this turn. "Meow."
+97|Starting item: Unstable DNA
+98|↷: Play an additional loot card this turn. The Binding of Isaac Four Souls: Eternal Edition!
+99|Starting item: Game Squid
+100|↷: Play an additional loot card this turn. "Bum-bo remember there even more Bum-bo! There a fat Bum-bo!"
+101|Starting item: Bag-o-Holes
+102|↷: Play an additional loot card this turn. WARNING: CHOKING HAZARD Small parts. Not suitable for children under 3 years old.
+103|Starting item: Guppy's Head
+104|Starting item: Stacy's Extra Head
+105|↷: Choose a dice roll. Its controller rerolls it.
+106|At the end of your turn, recharge this.
+107|-Eternal-
+108|↷: Choose a player or monster. Prevent the next instance of damage they would take this turn.
+109|↷: Look at the top 5 cards of a deck. Put them back in any order.
+110|(This can't be destroyed or put into discard.)
+111|↷: Add or subtract 1 from a roll.
+112|•Steal 1¢ from another player.
+113|•Look at the top card of a deck.
+114|•Discard a loot card, then loot 1.
+115|Each time you take damage, recharge this.
+116|At the start of your turn, put the top card of a deck into discard.
+117|↷: Put the top card of a discard on top of its deck.
+118|↷: Choose a player or monster. They gain +1 AT till end of turn.
+119|Each time you die, after paying penalties, gain +1 treasure.
+120|•Look at a player's hand. You may swap a card from your hand with one of theirs.
+121|•Loot 1, then put a card from your hand on top of the loot deck.
+122|↷: Put a counter on this.
+123|$: Remove 1 counter from this: Add 1 to a roll.
+124|$: Remove 2 counters from this: Deal 1 damage to a monster or player.
+125|$: Remove 5 counters from this: This becomes a soul and loses all abilities.
+126|↷: Cancel an attack. That player may attack an additional time this turn.
+127|↷: Choose a player. The next time that player would die this turn, prevent it. If it's their turn, cancel everything that hasn't resolved and end it.
+128|↷: Choose a player, then roll- That player gains ¢ equal to the result.
+129|•Discard your hand, then loot equal to the number of cards discarded.
+130|•Put a monster not being attacked or a shop item into discard.
+131|Each time a player rolls a 6, gain 2¢.
+132|Each time another player dies, loot 1.
+133|Each time you take damage, choose one-
+134|•Gain 2¢.
+135|•Loot 1, then discard a loot card.
+136|•Gain +2 AT till end of turn.
+137|↷: Loot 2, then discard 1 loot card.
+138|$: Pay 3¢: Play an additional loot card this turn.
+139|$: Pay 4¢: Loot 1.
+140|$: Pay 6¢: Deal 1 damage to a monster or player.
+141|↷: Add or remove an egg counter from a player or monster.
+142|Each time player or monster with an egg counter dies, each player without an egg counter loots equal to the number of egg counters on that player or monster.
+143|Each time you deal combat damage, roll-
+144|5-6: Deal 1 damage to a monster or player.
+145|Each time you kill a monster, choose another player. You and that player each loot 1.
+146|↷: Choose a non-active player. The next time the active player declares an attack this turn, the chosen player must make an attack roll after each attack roll the active player makes for the attack. If that monster dies this attack, the chosen player also gains the rewards.
+147|↷: Destroy an item. If it was controlled by a player, they may steal an item from the shop.
+148|At the end of your turn, roll-
+149|4-6: Recharge this.
+150|At the start of your turn, put a counter on this.
+151|You have +1 HP for each counter on this.
+152|At the end of your turn, if this has 3+ counters, remove all of them and loot 3.
+153|$: Discard a loot card: Put a counter on this.
+154|$: Remove 4 counters from this: Gain +1 treasure.
+155|At the end of your turn, loot 1 and discard a loot card.
+156|Each time you kill a monster, loot 1.
+157|$: Discard a loot card: Choose one-
+158|•Cancel your attack on a monster.
+159|•Gain 3¢.
+160|$: Discard 2 loot cards: Cancel the ↷ or $ ability of an item or a loot being played.
+161|Each time you take damage, put a counter on this.
+162|$: Remove 2 counters from this: A monster gains -1 DC till end of turn.
+163|You may attack an additional time on your turn.
+164|Each time you kill a monster, gain +1 HP till end of turn.
+165|$: Remove a counter from this: Choose a monster. Its AT becomes 1.
+166|$: Remove 2 counters from this: Deal 1 damage to up to 2 monsters or players.
+167|Each time you die, after paying penalties, flip your character if able then recharge it. Discard your hand and loot 3.
+168|As your turn starts, choose a shop item. This gains the abilities of that item till end of turn.
+169|As your turn ends, choose a shop item. This gains the abilities of that item till the start of your next turn. Recharge this.
+170|Each time you die, choose another player. That player dies.
+171|You don't lose ¢ or discard loot cards when paying the death penalty.
+172|↷: Choose a monster being attacked. Heal that monster to full HP, then deal damage equal to the number of HP healed in this way to another monster. If it's not your turn, cancel the attack and the active player may attack an additional time this turn.
+173|↷: Each other player may choose to gain 1¢. Gain 1¢, then 1¢ for each player who did.
+174|Shop items you purchase cost 3¢ less.
+175|↷: Destroy an item you control. If you do, put a counter on this.
+176|You have +1 AT for every 2 counters on this.
+177|You take no combat damage on attack rolls of 1.
+178|↷: Cancel the triggered ability of a monster or non-eternal item.
+179|↷: Gain +1 treasure. The next time your turn ends, destroy an item you control.
+180|↷: Flip this item.
+181|When this is flipped to this side, loot 1.
+182|(This can't be destroyed or put into discard)
+183|This item can be attacked.
+184|When this reaches 0 HP, the player attacking this gains its reward, then you flip it. That player may attack an additional time this turn.
+185|Rewards: Loot 2
+186|↷: Choose a dice roll. Its controller rerolls it, but rolls 2 dice instead. They choose another player. That player chooses one of the rolls as the result.
+187|This starts at level 6.
+188|If this is higher than level 0, instead of paying the death penalty, this levels down.
+189|Level 2+: You may play an additional loot card on your turn.
+190|Level 4+: At the end of your turn, discard a loot card and loot 2.
+191|Each time you declare an attack, recharge your character and loot 1.
+192|Each time you gain or are given a soul, this levels up.
+193|Level 1+: You have +1 AT for your first attack roll each turn.
+194|Level 2+: The first time you activate your character each round, recharge it.
+195|Level 3+: Prevent the first instance of damage you would take each turn.
+196|Each time you gain rewards from killing monsters, choose another player. They also gain the rewards.
+197|Each time another player gains rewards from killing monsters, you also gain half the rewards rounded down.
+198|You have +1 HP while it's not your turn.
+199|"Or do I...?"
+200|Each time a monster or player dies, you may recharge an item.
+201|At the start of your turn, you may reveal the top card of the loot deck. If it's a non- trinket, non-ambush card, each player may play a copy of it without using a loot play.
+202|At the start of your turn, you may recharge each item another player controls. Till end of turn you may activate their items as though you control them. At the end of your turn, that player loots 2.
+203|As your turn starts, choose an eternal item another player controls. This gains all of that item's abilities till the start of your next turn.
+204|↷: Flip a dice roll. (The roll becomes 7 - the current result.)
+205|↷: Copy a non-trinket, non-ambush loot being played.
+206|Each time you roll the same result twice in a row on each of your turns, put a counter on this.
+207|Each time you die, remove half the counters from this rounded down.
+208|You have +1 HP for every 2 counters on this.
+209|↷: Subtract 1 from a roll.
+210|↷: Deal 1 damage to a monster or player.
+211|Each time another player dies, recharge this.
+212|At the start of your turn each player loots 1.
+213|↷: Choose a player. They put a random loot card from their hand under this. Till end of turn, you may play that loot card without using a loot play.
+214|↷: Put a bounty counter on a monster.
+215|Monsters with a bounty counter on them have -1 DC.
+216|Each time a monster with a bounty counter on it dies, gain 3¢.
+217|↷: Each player votes on a monster or player. Each monster or player with the most votes or tied for the most takes 1 damage.
+218|At the end of your turn, each other player loots 2.
+219|↷: Give this to another player and roll-
+220|1-4: Each player loots 1.
+221|5-6: You discard 2 loot cards, then each player who controls a character named Johnny loots 2.
+222|↷: Change a number in the effect text of a card in play or loot being played by 1 till end of turn. The number can't go below 1 or above 6.
+223|•Put a counter on this.
+224|•Remove any number of counters from ths. Gain +1 AT for your next attack roll this turn for each counter removed in this way.
+225|•Remove any number of counters from this. Add 1 to a roll for each counter removed in this way.
+226|This starts with 3 counters.
+227|Each time you kill a monster put 2 counter on this.
+228|$: Remove a counter from this: Choose one-
+229|•Add 1 to your roll. •Gain 3¢
+230|Each time a monster or player dies, put a counter on this.
+231|$: Remove 10 counters from this: The active player takes an extra turn after this one.
+232|Rewards from non-boss monsters are doubled on your turn.
+233|↷: If it's your turn, put a monster not being attacked on the bottom of the monster deck.
+234|↷: Cancel the ↷ or $ ability of an item or a loot being played. This loses all abilities except eternal until the next time your turn ends.
+235|•Copy a non-trinket, non-ambush loot being played by another player that hasn't already been copied this turn.
+236|•Put a monster not being attacked into discard.
+237|•Prevent the next 1 damage you would take this turn.
+238|At the start of your turn, roll-
+239|1-2: Remove all counters from this.
+240|3-4: Put a HP counter on this.
+241|5-6: Put a AT counter on this.
+242|When you delcare an attack on a monster, you may give it +1 HP and +1 AT till end of turn. If you do, you may choose another player. They may team up for the attack. If that monster dies this turn, each player that made an attack roll against it this turn puts a HP counter on an item they control without a HP counter.
+243|If you would loot, instead loot that much +1.
+244|As your turn starts, discard your hand.
+245|↷: Give a loot card to another player. If you do, look at the top 2 cards of the loot deck. Put them back in any order, then loot 1.
+246|Each time a player rolls a 4, recharge this.
+247|-Eternal, Guppy-
+248|↷: If you killed a monster or player this turn, choose one that hasn't been chosen-
+249|•Loot 3. •Gain 7¢.
+250|•Put a HP or a AT counter on your character.
+251|•Remove this item from the game and gain +1 treasure. Put an eternal counter on it, then take an extra turn after this one.
+252|Each time a player rolls a 1, loot 1.
+253|Each time a player would roll a 1, you may force that player to reroll it.
+254|Each time a player rolls a 2, you may swap a non-eternal item you control with a non-eternal item they control.
+255|Each time a player rolls a 2, you may recharge an item.
+256|Each time a player rolls a 3, you may put the top card of the monster deck in a monster slot not being attacked.
+257|Each time a player rolls a 4, they must give you a loot card.
+258|Each time a player rolls a 4, you may loot 1, then discard a loot card.
+259|Each time a player rolls a 6, you may deal 1 damage to them.
+260|Loot +1 during your loot step.
+261|Each time a player rolls a 5, you may put a monster not being attacked into discard and replace it with the top card of the monster deck.
+262|Each time a player rolls a 5, gain 3¢.
+263|Each time a player rolls a 6, reveal the top card of any deck. Put it back or put it into discard.
+264|Each time a player rolls a 3, you may look at their hand and steal a loot card from them.
+265|+1 HP
+266|You have +1 to attack rolls.
+267|You may play an additional loot card on your turn.
+268|You have +1 AT for the first attack roll each turn.
+269|Each time you take damage, you may recharge your character.
+270|+1 AT
+271|Each time you deal combat damage to a monster, deal 1 damage to another player.
+272|Each time you roll an attack roll of 6, deal 1 damage to each other player.
+273|You may look at the top card of the treasure deck at any time on your turn.
+274|You may purchase an additional time on your turn.
+275|You have +1 AT for your first attack roll each turn.
+276|At the start of your turn, choose a player at random. That player destroys an item they control.
+277|Damage you would take is reduced to 1.
+278|At the end of your turn, you may discard any number of loot cards, then loot equal to the number of cards discarded in this way.
+279|At the end of your turn, look at the top 4 cards of the treasure deck. Put them back in any order.
+280|At the end of your turn, look at the top 4 cards of the loot deck. Put them back in any order.
+281|At the end of your turn, look at the top 4 cards of the monster deck. Put them back in any order.
+282|Each time you take damage, loot 1.
+283|The first time you take damage each turn, you may recharge an item.
+284|Each time you take damage, put counters on this equal to the amount of damage taken. Then, if this has 6+ counters, remove 6 counters from this and gain +1 treasure.
+285|Each time you die, before paying penalties, gain 8¢.
+286|Each time you die, before paying penalties, loot 3.
+287|Other players can't play loot cards or activate items on your turn.
+288|Shop items you purchase cost 5¢ less.
+289|If another player would pay the death penalty, you choose what item they would destroy and you gain any loot cards and ¢ they would lose.
+290|Each time you activate an item, gain 1¢.
+291|Each time a monster dies, gain 3¢.
+292|At the end of your turn, if you have 0¢, gain 6¢.
+293|At the end of your turn, if you have 0 loot cards in your hand, loot 2.
+294|At the end of your turn, if you have 8 or more loot cards in your hand, loot 2.
+295|At the start of your turn, you may put any number of shop items into discard.
+296|1-2: Gain 3¢.
+297|3-4: Loot 1.
+298|5-6: Take 1 damage.
+299|While you have 0 loot cards in your hand, you have +1 AT.
+300|While you have 0¢, you have +1 to attack rolls.
+301|If you would gain any number of ¢, this levels up by that much instead.
+302|Level 1+: You have +2 to your first attack roll each turn.
+303|Level 10+: You have +1 AT.
+304|Level 25+: You may attack any number of times on your turn.
+305|When you would roll a 1, you may change the result to a 6.
+306|Each time you take damage, roll-
+307|1-3: Each other player takes 1 damage.
+308|4-6: Deal 1 damage to a monster.
+309|Each time you declare an attack, roll-
+310|1-2: Deal 1 damage to a monster.
+311|3-4: Deal 1 damage to a player.
+312|Each time you would die, roll-
+313|1-3: Prevent death. If it's your turn, cancel everything that hasn't resolved and end your turn..
+314|-Guppy-
+315|This item starts with 9 counters on it.
+316|If you would take damage while this has counters on it, remove that many counters and prevent that much damage.
+317|Monsters have +1 DC on your turn.
+318|When you die, before paying penalties, give this to another player.
+319|If you would take any amount of damage, take that much damage +1 instead.
+320|If this would be destroyed, it becomes a soul instead.
+321|↷: Destroy this. If you do, roll-
+322|1: Gain 1¢.
+323|2: Gain 6¢.
+324|3: Kill a monster.
+325|4: Loot 3.
+326|5: Gain 9¢.
+327|6: This becomes a soul. Gain it.
+328|↷: Choose a player. Till end of turn, if they would loot any number of loot cards, they loot double that number instead.
+329|↷: Deal 1 damage to a monster.
+330|$: Remove 3 counters from this: Kill a player or monster.
+331|↷: Deal 1 damage to a player.
+332|↷: Subtract up to 2 from a roll.
+333|↷: Add up to 2 to a non-attack roll.
+334|↷: Add 1 to a roll.
+335|•Put each monster not being attacked on the bottom of the monster deck.
+336|•Put each shop item on the bottom of the treasure deck.
+337|↷: Choose a monster. The active player must attack that monster this turn if able.
+338|↷: Put a non-event monster card in discard on top of the monster deck.
+339|↷: Reroll an item. (Destroy that item and replace it with the top card of the treasure deck.)
+340|↷: Roll-
+341|1: Loot 1.
+342|2: Loot 2.
+343|3: Gain 3¢.
+344|4: Gain 4¢.
+345|5: Gain +1 HP till end of turn.
+346|6: Gain +1 AT till end of turn.
+347|↷: Put the top card of each deck into discard.
+348|↷: Look at the top card of a deck. You may put that card on the bottom of that deck.
+349|↷: Loot 1, then put a loot card from your hand on top of the loot deck.
+350|↷: The next time a player would loot, they loot from the top of the loot discard instead.
+351|↷: Choose a non-eternal passive item. This becomes a copy of that item till end of turn.
+352|↷: Recharge another item.
+353|↷: The next time you play a non- trinket, non-ambush loot card this turn, copy it.
+354|↷: This copies a ↷ ability of a non- eternal item.
+355|↷: Choose a monster or player. The next instance of damage they take this trun is reduced to 1.
+356|↷: Cancel the
+357|↷ or $ ability of an item.
+358|↷: Prevent the next 1 damage you would take this turn. When you prevent damage this way, deal 1 damage to another player.
+359|↷: Swap this with a non-eternal item another player controls.
+360|↷: Gain 1¢.
+361|Each time a player rolls a 1, you may recharge this.
+362|↷: Steal 3¢ from a player.
+363|↷: Choose another player. Steal a loot card from them at random.
+364|↷: Change the result of a dice roll to a 1 or 6.
+365|↷: Choose a non-eternal item. This becomes a copy of that item. (This change is indefinite.)
+366|↷: Each player gives their hand to the player to their left.
+367|↷: Each player votes on an item in play. Destroy the item with the most votes. If there is a tie, nothing happens.
+368|↷: Before a dice is rolled, choose a number. If the next roll is that number, loot 3.
+369|1-2: Loot 1.
+370|3-4: Gain 4¢.
+371|1-2: Gain 1¢.
+372|5-6: Gain +1 HP till end of turn.
+373|↷: Destroy another item, then roll-
+374|1-5: Destroy this and loot 2.
+375|6: Recharge this.
+376|↷: Choose a player. That player gives you a loot card.
+377|"He shall lay his hand on the head of the burnt offering, that it may be accepted for him to make atonement on his behalf." Leviticus 1:4
+378|↷: Pay 1 HP. If you do, choose a player. Prevent the next instance of up to 2 damage they would take this turn.
+379|This enters play deactivated.
+380|↷: Destroy this. If you do, steal a soul from another player.
+381|↷: Destroy this. If you do, choose one-
+382|•Kill a player or monster.
+383|•Destroy an item or soul.
+384|↷: Destroy this. If you do, you may play any number of additional loot cards till end of turn.
+385|↷: Destroy this. If you do, choose a player. They reroll each item they control. (Destroy those items and replace each with the top card of the treasure deck.)
+386|$: Remove a counter from this: Prevent the next 1 damage you would take this turn.
+387|$: Destroy 2 items you control: Steal a non-eternal item from any player.
+388|$: Give another non-eternal item you control to another player: Gain 8¢.
+389|$: Pay 4¢: Recharge an item.
+390|$: Pay 10¢: Steal a non-eternal item a player controls.
+391|$: Pay 5¢: Deal 1 damage to a monster or player.
+392|$: Pay 3¢: Roll-
+393|$: Discard a loot card: Gain 3¢.
+394|Each time a player would roll a 5, you may force that player to reroll it.
+395|At the start of your turn, you may look at the top 2 cards of the treasure deck.
+396|You may attack up to 99 times on your turn.
+397|You take no combat damage on attack rolls of 4.
+398|Each time you deal combat damage to a monster on an attack roll of 6, deal 1 damage to each other monster.
+399|At the end of your turn, you may recharge up to 2 items you control.
+400|Each time you deal combat damage to a monster, deal 1 damage to each other monster.
+401|At the end of your turn, discard a loot card.
+402|↷: Reveal the top 4 cards of the monster deck. You may put an event card revealed this way in a monster slot not being attacked. Put the rest on the bottom of the dek in a random order.
+403|2-3: Gain 1¢.
+404|4-6: Look at the top card of a deck.
+405|Each time a player rolls the same result twice in a row on the same turn, recharge this.
+406|↷ or $ ability of an item or a loot being played that targets an item or dice roll you control.
+407|•Destroy a curse.
+408|•Cancel your attack.
+409|•Kill a monster named Mom!, Mom's Heart!, or It Lives!
+410|↷: Choose a player then roll-
+411|1-3: Double the number of ¢ they have.
+412|4-6: That player loses all ¢.
+413|↷: Till end of turn, each time a player rolls an attack roll of 1 or 2, deal 1 damage to each monster.
+414|↷: Destroy this. If you do, kill a monster. At the end of the turn, kill all players.
+415|$: Discard a loot card: Put the top card of the monster deck in a monster slot not being attacked.
+416|$: Pay 3¢: You may play up to 2 additional loot cards this turn.
+417|+2 AT
+418|Each time you deal combat damage, deal 1 damage to another monster or player.
+419|Each time you roll the same result twice in a row on an attack roll on the same turn, kill the monster you're attacking.
+420|Each time you deal damage, gain 1¢.
+421|Each time you kill a monster or player, gain 2¢.
+422|Combat damage you deal on attack rolls of 6 is increased by 3.
+423|When you roll an attack roll of 1, end your turn. Cancel everything that hasn't resolved.
+424|If another player declares an attack on a monster, you may choose which monster they attack.
+425|+2 HP
+426|Each time you take damage, discard a loot card.
+427|Each time you miss an attack roll, roll-
+428|1-3: Deal 1 damage to a monster or player.
+429|You may add or subtract 1 from any of your non-attack rolls.
+430|At the start of your turn, roll- You may change the result of your next roll this turn to this result.
+431|At the start of your turn, deal 1 damage to a monster or player.
+432|+3 AT
+433|Each time you take damage, die!
+434|Each time a player rolls a 2, you may deactivate an item.
+435|Each time a player rolls a 1, you may reroll an item they control.
+436|When you would die on your turn, destroy this. If you do, prevent death, heal to full HP, and cancel your attack. You may attack an additional time this turn.
+437|Each time another player gains ¢, they must give you 1¢.
+438|Each other player plays with their hand revealed.
+439|Your character doesn't recharge during your recharge step.
+440|↷: Change the result of a dice roll to a 3.
+441|↷: Look at the top card of a deck. You may put it into discard or put it back on top.
+442|Each time you take damage, you may recharge this.
+443|↷: Add up to 2 to an attack roll.
+444|•Each player loots 1.
+445|•Each player gains 2¢.
+446|•Each player takes 1 damage.
+447|↷: Choose another player. They give you a loot card, reveal it, then you must play that loot card if able. This doesn't use a loot play.
+448|↷: Reveal the top 6 cards of the monster deck. Give any curse cards revealed to the player or players of your choosing. Put the rest on the bottom of the deck in any order.
+449|↷: Before a dice is rolled, choose a number. Till end of turn, each time that number is rolled, deal 1 damage to a monster or player.
+450|↷: The next time a player would roll a dice, they instead roll 4 dice. You choose one of the rolls as the result.
+451|1-3: Deal 1 damage to each player.
+452|4-6: Deal 1 damage to each monster.
+453|↷: Destroy this. If you do, each player destroys a soul they control.
+454|↷: Destroy this. If you do, choose another player. They give you half of their ¢ and loot cards rounded down, then give you an item.
+455|$: Discard a loot card: Force a player to discard 2 loot cards.
+456|Each time you deal damage to a monster gain +1 AT till the end of turn.
+457|Each time you make your first attack roll for your turn, you may change the dice result into a 5.
+458|↷: Deal 1 damage to a monster, player and yourself.
+459|When you gain or purchase this, loot 1.
+460|Each time you declare an attack on a monster, roll-
+461|5-6: That monster gains -1 DC till end of turn.
+462|When you gain or purchase this, destroy it. If you do, look at the top 10 cards of the treasure deck and gain 1. Put the rest on the bottom of the deck in a random order.
+463|After the third attack roll you make each turn, you gain +1 AT till end of turn.
+464|When you gain this, search the loot deck for up to 2 cards named Bomb!. Reveal them, put them in your hand, then shuffle the deck.
+465|If you would deal any amount of non-combat damage, deal that much damage +1 instead.
+466|$: Destroy this: Choose any number of players. Look at the top x cards of the treasure deck, where x is the number of chosen players, and put any of them back or on the bottom of the deck in any order. Gain +1 treasure, then each chosen player gains +1 treasure.
+467|↷: Choose a deactivated item in play. That item does not recharge at the start of its controllers next turn.
+468|At the start and end of your turn, you may put an egg counter on a player or monster without an egg counter.
+469|Each time player or monster with an egg counter dies, remove their egg counters. Each player without an egg counter gains 2¢ for each egg counter removed in this way.
+470|↷: Put an egg counter on another player.
+471|Players with egg counters can be attacked as if they were monsters with a 4+ DC. When a player with an egg counter dies remove all their egg counters, the player that killed them loots 1.
+472|$: Pay 5¢: Put an egg counter on a player or monster.
+473|Players and monsters with egg counters gain +1 AT for each egg counter on them. If that player or monster dies, remove all their egg counters.
+474|Each time you would deal damage to a monster or player, roll-
+475|4-5: You heal 1 HP.
+476|6: Add 1 to that instance of damage.
+477|↷: Play with the top card of the loot deck revealed till end of turn. You may play the top card of the loot deck till end of turn. (Normal timing and cost rules still apply.)
+478|↷: Prevent all damage you would take till end of turn. When you roll a 1-3 this turn, cancel everything that hasn't resolved and end the turn.
+479|While you control another item or soul named Cube of Meat or Ultra Flesh Kid!, you have +1 AT.
+480|You take no combat damage on attack rolls of 2.
+481|While you control another item or soul named Cube of Meat or Ultra Flesh Kid!, you have +1 HP.
+482|You take no combat damage on attack rolls of 3.
+483|While you control another item or soul named Cube of Meat or Ultra Flesh Kid!, you take no combat damage on attack rolls of 4.
+484|You have +1 to the 1st, 3rd, and 5th attack roll you make each turn.
+485|Each time you declare a purchase, before choosing what to purchase, you may look at the top 7 cards of the treasure deck and put them back in any order.
+486|↷: Destroy this. If you do, look at the top 7 cards of the treasure deck. Gain 2 of them, then put the rest on the bottom of the deck in a random order.
+487|Prevent the first instance of combat damage you would take each turn.
+488|You have +1 to the first attack roll you make each turn.
+489|You have +2 AT for the second attack you make each turn.
+490|You have 5+ DC and can be attacked.
+491|On your turn, other players have 5+ DC and can be attacked.
+492|↷: Till end of turn, each player has 4+ DC and can be attacked.
+493|Each time a player is killed by another player, loot 1.
+494|$: Pay 1 HP: Choose a monster. Prevent the next instance of damage it would take this turn.
+495|Ave Satanas.
+496|Monsters have -1 DC on your turn.
+497|Your attack rolls of 1 or 6 count as misses.
+498|Each time a player rolls a 2, you may deal 1 damage to a monster or player.
+499|At the start of your turn, look at the top 3 cards of the treasure deck and reveal one. This becomes a copy of the revealed card till end of turn. Put the cards on the bottom of the deck in a random order.
+500|$: Destroy this: Gain 25¢
+501|$: Destroy this: Steal all shop items.
+502|At the end of your turn, recharge your character.
+503|Each time you roll a dice, put a counter on this.
+504|$: Remove 6 counters from this:
+505|Deal 1 damage to each other player and each monster.
+506|Each time you roll a 6, deal 1 damage to a monster or another player.
+507|↷: Recharge a character.
+508|At the end of your turn, you may recharge an item.
+509|If you would die during your turn, destroy this, prevent death, heal to full HP, and cancel your attack if able. You may attack an additional time this turn.
+510|Each time you deal combat damage to a monster, roll-
+511|4-6: Deal 1 damage to another monster or player.
+512|When the 2nd counter is put on this, gain 10¢.
+513|When the 4th counter is put on this, loot 4.
+514|When the 6th counter is put on this, gain +2 treasure.
+515|You may attack players who control more souls than you. They have 3+ DC for the attack.
+516|Each time you kill a player, loot 1.
+517|Each time a player dies, this levels up.
+518|Level 4+: You have +1 AT.
+519|Level 8+: At the start of your turn, deal 1 damage to a monster or player.
+520|Level 10+: At the start of your turn, roll-
+521|1-3: You die.
+522|When you gain or purchase this, reveal the top 10 cards of the loot deck. Put each card with "Bomb" in its name in your hand and the rest on the bottom of the loot deck.
+523|At the start of your turn, put a card with "Bomb" in its name from the loot discard into your hand.
+524|At the start of your turn, put a counter on this. Then, if this has 3+ counters, remove all counters from this and deal 1 damage to a monster or player.
+525|While this has 2 counters on it, you have +1 AT.
+526|At the start of your turn, loot x, where x is the number of souls the player with the most souls controls minus the number of souls you control.
+527|If you would gain any number of treasures, instead gain that many +1.
+528|When you die, before paying penalties, destroy this.
+529|Combat damage you deal is doubled on attack rolls of 6.
+530|Combat damage you take is doubled on attack rolls of 1.
+531|Prevent all damage you would take while it's not your turn.
+532|The first time each turn another player plays a loot card that targets you or something you control, you may cancel it.
+533|You take no combat damage on attack rolls of 1 or 6.
+534|Monsters have -x DC on your turn, where x is the number of souls the player with the most souls controls minus the number of souls you control.
+535|Each time you die, before paying penalties, put 2 counters on this.
+536|When this is destroyed, gain x¢ and loot x, where x is equal to the number of counters on this.
+537|When this enters play, expand shop slots by 2.
+538|Each time another player purchases a shop item, gain 2¢ and loot 1.
+539|Each time you kill a monster, roll-
+540|1-2: Gain 2¢.
+541|3-4: Loot 2, then put a loot card from your hand on top of the loot deck.
+542|5-6: Recharge each item you control.
+543|Each time a player rolls a 3, choose a monster. It gains -1 DC till end of turn.
+544|When you gain or purchase this, reveal the top 10 cards of the loot deck. Put each card named Pills! in your hand and the rest on the bottom of the loot deck.
+545|At the start of your turn, put a card named Pills! from the loot discard into your hand.
+546|At the start of your turn, you may choose a non-eternal item. Put a counter on that item or remove one from it. Otherwise, gain 1¢.
+547|You have +2 HP.
+548|Rewards: 5¢
+549|When you gain or purchase this, put counters on it equal to the number of loot cards in your hand.
+550|At the end of your turn, if you have fewer loot cards in your hand than there are counters on this, loot 2.
+551|At the start of your turn, you may look at the top 3 cards of a deck and put them back in any order.
+552|Shop items you purchase cost 1¢ less.
+553|$ items you control cost 1¢ less to activate.
+554|Each time you purchase from the shop or treasure deck, gain 1¢.
+555|At the end of your turn, gain 1¢.
+556|At the end of your turn, give another player a loot card.
+557|At the start of your turn, take 1 damage and put a counter on this. Then, if this has 6+ counters, it becomes a soul and loses all abilities.
+558|At the end of your turn, give this to another player.
+559|At the end of your turn, if this has 12+ counters, it becomes a soul and loses all abilities.
+560|$: Destroy this: Roll-
+561|1: You die.
+562|2: Loot 3.
+563|3: Gain 9¢.
+564|4: Gain +1 treasure.
+565|5: Gain +2 treasure.
+566|↷: Choose a shop item. Other players may bid ¢ for it, starting at 1 or more ¢. In turn order, other players may top the high bid. Bidding ends when the high bid stands. The high bidder pays you the number of ¢ they bid and steals the chosen item.
+567|↷: This becomes a copy of an eternal item you control. This loses eternal. (This change is indefinite.)
+568|↷: Put a non- event monster card in discard in a monster slot not being attacked.
+569|$: Remove 2 counters from this: Till end of turn, if a player would roll a 2 or 3, it becomes a 1 instead.
+570|↷: Put a monster not being attacked under this if there are no cards under this.
+571|↷: Put a monster from under this in a monster slot not being attacked. The active player must make an additional attack on it this turn.
+572|↷: Look at the top 3 cards of the loot deck. Put one in your hand and put the rest in another player's hand.
+573|↷: Each other player may choose to loot 1. Each player that does gives you a loot card.
+574|Each time a monster dies, put a counter on this.
+575|↷: Remove 1 or more counters from this: Loot 1. If 3+ counters were removed, deal 1 damage to a monster instead.
+576|When you gain or purchase this, gain 9¢.
+577|↷: Put a counter on this. Gain ¢ equal to the number of counters on this, then give this card to another player.
+578|↷: Gain +1 treasure, put a counter on this, then give this to another player.
+579|At the start of your turn, roll- If the result is less than the number of counters on this, destroy it and all other items you control.
+580|↷: Choose a non-eternal card in play. Put a counter on it of a type already on it or remove a counter from it.
+581|↷: Look at the top 3 cards of the treasure deck. Put them back in any order, then put a shop item into discard.
+582|Shop items you purchase cost 4¢ less.
+583|↷: Look at the top 3 cards of the room or monster deck. You may put one of those in a slot and the rest back. This can't be activated during an attack.
+584|↷: Choose a shop item. This becomes a copy of that item till the start of your next turn. Recharge this.
+585|At the start of your turn, you may put a shop item into discard.
+586|↷: Look at a player's hand and the top card of a deck. You may put the top card of a deck into discard.
+587|↷: Destroy this. If you do, deal 3 damage to each monster and player.
+588|↷: Destroy this. If you do, destroy all souls. Each player discards their hand and loots 3.
+589|↷: Destroy this. If you do, choose a character card from outside the game. Replace your character with it and your starting item with the chosen card's starting item.
+590|$: Destroy this: Roll- Gain x¢, where x is 4 times the result.
+591|At the end of your turn, put a counter on this.
+592|$: Remove 2 counters from this: Recharge each item a player controls.
+593|This can't be recharged except by its own abilities.
+594|↷: Recharge up to 3 other items in play.
+595|$: Pay 7¢: Recharge this.
+596|Each time a player rolls a 2, put a counter on this.
+597|$: Remove 3 counters from this: Put the top card of the loot discard into your hand.
+598|When you gain or purchase this, gain 14¢.
+599|$: Pay 4¢: Give this to another player.
+600|At the end of your turn, discard a loot card. If you can't, take 2 damage.
+601|Each time a player rolls a 1, put a counter on this.
+602|$: Remove 3 counters from this: Deal 1 damage to a monster or player.
+603|$: Pay 4¢: Choose a player or monster. Prevent the next 1 damage they would take this turn.
+604|You take no combat damage on attack rolls of 2 or 3.
+605|Each time you roll an attack roll of 1, you die.
+606|You have +1 HP and +1 AT.
+607|Each time you purchase a shop item, loot 3.
+608|Each time you declare an attack, before choosing what to attack, you may look at the top 5 cards of the monster deck and put them back in any order.
+609|You have +1 AT while you control no other non-eternal items.
+610|You take no combat damage on attack rolls of 4 or 5.
+611|At the start of each other player's turn, you may offer to high-five them. If they accept, they take no combat damage on attack rolls of 4 or 5 till end of turn.
+612|At the start of your turn, choose any number of players. Those players loot 1.
+613|1-3: Roll again.
+614|4: Deal 1 damage to a monster or player. Roll again.
+615|5. Deal 1 damage to a monster or player.
+616|6: If it's your turn, end it. Cancel everything that hasn't resolved.
+617|↷: Put a monster not being attacked on the bottom of the monster deck.
+618|Each time a monster dies, recharge this.
+619|•Put each monster not being attacked into discard.
+620|•Put each shop item into discard.
+621|•Put each room into discard.
+622|↷: Destroy this. If you do, cancel everything that hasn't resolved. Take an extra turn after this one.
+623|$: Discard a loot card: This levels up!
+624|Level 4+: You have +1 HP.
+625|Level 8+: Monsters have -1 DC on your turn.
+626|Level 10+: You take no combat damage on attack rolls of 1 or 2.
+627|$: Discard a loot card: Roll. If the discarded card was named Pills!, roll 3x instead-
+628|1-2: You gain +1 HP till end of turn.
+629|3-4: You gain +1 AT till end of turn.
+630|$: Pay 2¢: Roll-
+631|3-4: Deal 1 damage to another player.
+632|5-6: Deal 1 damage to a monster.
+633|Each time you deal combat damage to a monster, deal 2 damage to another player. You can't attack on your next turn.
+634|↷: Deal 1 damage to each monster and yourself.
+635|Each time a soul enters another player's control, put a counter on this. Then, if this has 3+ counters, it loses all abilities and becomes a soul.
+636|1-2: Take 1 damage.
+637|3-6: Deal 1 damage to a monster or player.
+638|Each time you gain 3 or more ¢ at once. Recharge this.
+639|While this is charged, other players can't choose you or something you control as the target of a loot or ability.
+640|↷: Cancel your attack and heal to full HP.
+641|Each time you die, put 3 counters on this.
+642|$: Remove 2 counters from this: Choose a player. The next time that player would die this turn, prevent death and heal them to full HP. They may cancel their attack.
+643|Each time a soul enters another player's control, choose 2 players. They each steal a shop item and loot 1.
+644|↷: Choose a player. The next time they would roll a dice, they instead roll a D8. Rolls of 7 or 8 count as a roll of 6.
+645|Each time a player rolls a 6, recharge this.
+646|Each time another player pays the death penalty, gain 2¢ and put their death penalty item under this.
+647|•Put a card from under this on top of its deck.
+648|•Gain 1¢ for each card under this.
+649|↷: Choose a ↷ or $ ability on an item another player controls. They must activate that ability if able.
+650|At the start of your turn, you may look at the top 2 cards of a deck. Put any number of them into discard and the rest back in any order.
+651|•Gain +1 AT for your next attack roll this turn.
+652|Your character has "↷: Put a counter on an item named Magic Mushroom."
+653|1: Each monsters' AT becomes 1.
+654|2: Destroy this. If you do, put 1 AT counter on your character.
+655|3: Deactivate all cards in play.
+656|4: Your max hand size becomes 0 till the start of your next turn.
+657|5: Each monsters' AT becomes 9.
+658|6: Destroy this. If you do, your AT becomes 9 till end of turn.
+659|Each time you declare an attack, choose another player. That player teams up with you.
+660|-Familiar-
+661|Rewards: Loot 1
+662|↷: Destroy this. If you do, reveal the top 5 cards of the loot deck. You may play any number of them without using a loot play. Put the rest into discard.
+663|When you gain this item, choose one from each list. This item gains the chosen text from each in that order.
+664|$: Remove 9 counters from this:
+665|Destroy this. If you do, deal 999 damage to each monster and each player.
+666|↷: Remove all counters from this and give it to another player.
+667|At the end of your turn, put a counter on this, then take damage equal to the number of counters on this.
+668|To be added
+669|Gain 1¢.
+670|Gain 2¢.
+671|Gain 3¢.
+672|Gain 4¢.
+673|Gain 5¢.
+674|Gain 10¢.
+675|Cancel the ↷ or $ ability of an item or a loot being played.
+676|Deal 1 damage to a monster or player.
+677|Deal 3 damage to a monster or player.
+678|Recharge an item.
+679|Choose a player. Recharge each item they control.
+680|Choose a dice roll. Its controller rerolls it.
+681|Choose a player. Prevent the next 1 damage they would take this turn.
+682|Roll:
+683|1-2: You gain +1 AT till end of turn.
+684|3-4: You gain +1 HP till end of turn.
+685|Roll-
+686|3-4: Loot 3.
+687|5-6: Discard 1 loot card.
+688|1-2: Gain 4¢.
+689|3-4: Gain 7¢.
+690|5-6: Lose 4¢.
+691|Put each monster not being attacked into discard and replace each with the top card of the monster deck.
+692|Choose one-
+693|•Choose a player. Prevent the next 1 damage they would take this turn.
+694|1: Each player gains 1¢.
+695|2: Each player loots 2.
+696|3: Each player takes 3 damage.
+697|4: Each player gains 4¢.
+698|5: Each player loots 5.
+699|6: Each player gains 6¢.
+700|Each time a player dies, before paying penalties, loot 1.
+701|-Trinket-
+702|(This loot becomes an item under your control when it resolves.)
+703|Each time you take damage, gain 1¢.
+704|If you would gain any number of ¢, gain that much +1¢ instead.
+705|At the start of your turn, look at the top card of the loot deck. You may put it on the bottom.
+706|When you would die, roll-
+707|6: Prevent death. If it's your turn, cancel everything that hasn't resolved and end it.
+708|At the start of your turn, look at the top card of the monster deck. You may put it on the bottom.
+709|At the start of your turn, look at the top card of the treasure deck. You may put it on the bottom.
+710|Each time you would take damage, roll-
+711|6: Prevent 1 of that damage.
+712|-Trinket, Guppy- (This loot becomes an item under your control when it resolves.)
+713|When this enters play, it becomes a soul. (It's no longer an item.)
+714|End the turn. Cancel everything that hasn't resolved.
+715|Change the result of a dice roll to a number of your choosing. (Rolls can't go below 1 or above 6.)
+716|Choose a player or monster, then roll- Deal damage to them equal to the result.
+717|Choose a player. They gain +1 AT and +1 to dice rolls till end of turn.
+718|Look at the top 5 cards of the monster deck. Put 1 on top and the rest on the bottom.
+719|Choose a player or monster. Prevent the next instance of up to 2 damage they would take this turn.
+720|Choose a player. They gain +2 HP till end of turn.
+721|Choose a player. They gain +1 AT and +1 HP till end of turn.
+722|Choose a player. Loot and gain ¢ until you have the same number of each as they do.
+723|Look at the top 5 cards of the treasure deck. Put 1 on the top and the rest on the bottom.
+724|2: Take 2 damage.
+725|3: Loot 3.
+726|4: Lose 4¢.
+727|5: Gain 5¢.
+728|6: Gain +1 treasure.
+729|Choose a player. They gain +1 AT till end of turn and may attack an additional time this turn.
+730|Look at the top card of each deck. You may put any of those cards on the bottom of their deck, then loot 2.
+731|Kill a player.
+732|Choose one- Take 1 damage and gain 4¢.
+733|Take 2 damage and gain 8¢.
+734|Destroy an item you control. If you do, steal a non- eternal item from a player or from the shop.
+735|1-2: Each player takes 1 damage.
+736|3-4: Each monster takes 1 damage.
+737|5-6: Each player takes 2 damage.
+738|Gain +1 treasure.
+739|Look at the top 5 cards of the loot deck. Put 1 on top and the rest on the bottom.
+740|Put this on the bottom of the loot deck. If you do, take an extra turn after this one if it's your turn.
+741|Choose a player who controls the most souls or tied for the most. That player destroys a soul they control.
+742|Look at each player's hand, then loot 2.
+743|Gain 1¢, then recharge an item.
+744|1-2: Recharge each item you control.
+745|3-4: Monsters you attack have -1 DC till end of turn.
+746|5-6: Monsters you attack have +2 DC till end of turn.
+747|Loot x, where x is the number of loot cards in your hand.
+748|Each time you take combat damage from a monster or player on an attack roll of 1, deal 1 damage to them.
+749|You have +1 to your first dice roll each turn.
+750|Choose a player. They gain x¢, where x is the number of ¢ they have.
+751|Look at a player's hand. You may steal a loot card from them.
+752|The first shop item a player purchases this turn costs 0¢.
+753|Choose a player. The next time that player would die this turn, prevent death. If it's their turn, cancel everything that hasn't resolved and end it.
+754|Loot 3.
+755|1-2: Deal 1 damage to a player.
+756|3-4: Deal 1 damage to a monster.
+757|1-2: Reroll an item you control.
+758|3-4: Reroll an item.
+759|5-6: Reroll each item you control. (Destroy that item and replace it with the top card of the treasure deck.)
+760|1-2: Cancel the ability of a loot being played.
+761|3-4: Each other player discards a loot card.
+762|Look at the top 4 cards of a deck and put them back in any order.
+763|Reroll an item. (Destroy that item and replace it with the top card of the treasure deck.)
+764|1-2: Deal 1 damage to each monster.
+765|5-6: Discard your hand, then loot 3.
+766|Each time you miss an attack roll, deal 1 damage to another player.
+767|4-6: Recharge an item.
+768|The first time you would gain ¢ on each of your turns, roll-
+769|1-3: Gain 1¢ instead.
+770|4-6: Gain double the number of ¢ you would've gained.
+771|Each time another player dies, you may recharge an item.
+772|Other players can't play loot cards or activate items till end of turn.
+773|As you play this, choose an item. This copies one of that item's ↷ abilities.
+774|The active player may attack the monster deck any number of times till end of turn.
+775|When this is destroyed, deal 2 damage to a monster or player.
+776|"As a mad man who casteth firebrands, arrows, and death," Proverbs 26:18
+777|When this enters play, gain +2 treasure and give this to another player. It becomes a soul. (It's no longer an item.)
+778|FourSouls.com
+779|At the start of your turn, roll:
+780|1-3: Nothing
+781|4-6: This becomes a copy of any non-eternal item in play till the end of your turn.
+782|(This card counts as a passive item)
+783|Gain 1¢, then roll.
+784|Choose a player at random. That player gives you a non- eternal item they control.
+785|5-6: This becomes an item with "+1 AT." Gain it.
+786|5-6: This becomes an item with "Prevent the first 1 damage you would take each turn." Gain it.
+787|Rewards are doubled till end of turn.
+788|1-3: Give this to the player to your left.
+789|4-6: Gain 5¢.
+790|Deal 2 damage to a monster or player.
+791|Choose a player. Prevent the next 1 damage they would take this turn. Till end of turn, when that player dies, deal 2 damage to each other player other than that player and you.
+792|1-2: Loot 3, then put 3 cards from your hand on top of the loot deck in any order.
+793|3-4: Loot 3, then put 1 card from your hand on top of the loot deck.
+794|5-6: Loot 3.
+795|Roll 3 times!-
+796|1-2: You gain +1 AT till end of turn!
+797|3-4: You gain +1 HP till end of turn!
+798|5-6: You take 1 damage!
+799|Look at the top 5 cards of the monster or room deck and put them back in any order, then put a room or monster not being attacked into discard.
+800|Destroy an item. If that item was controlled by a player, they steal an item from the shop.
+801|Choose a player. Each item they control gains eternal till end of turn.
+802|If this would be destroyed, if it has no counters on it, put a counter on it instead.
+803|You have +1 HP while this has a counter on it.
+804|Each time you activate an item, you may put a room or monster not being attacked into discard.
+805|Prevent all non-combat damage you would take.
+806|When this enters play, put a gold counter on another non-eternal item you control.
+807|This has the abilities of other items with gold counters on them.
+808|If you would loot, except during the loot step, instead loot that much +1.
+809|Abilities and the death penalty can't make you discard loot cards or lose ¢.
+810|The first time you kill a monster on your turn, heal 1 HP and you may attack an additional time this turn.
+811|-Eternal, Trinket- (This loot becomes an item under your control when it resolves.)
+812|When this is destroyed, gain +1 treasure.
+813|Choose another player. Loot x, where x is the number of loot cards in that player's hand.
+814|Gain x¢, where x is the number of monster slots plus the number of loot cards in your hand.
+815|Cancel an attack on a monster and put that monster card on the bottom of the monster deck.
+816|Choose up to 3 non-event monster cards in discard. Put them in one or more monster slots not being attacked.
+817|•The active player may attack an additional time this turn.
+818|•Put the top card of the monster deck in a monster slot not being attacked.
+819|Change a number in the effect text of a card in play or loot being played by 1 till end of turn. The number can't go below 1 or above 6.
+820|When this enters play, loot 1.
+821|At the end of your turn, you may return this to your hand.
+822|Just use your loot.
+823|Gain +2 AT till end of turn.
+824|As a cost to play this, discard your hand.
+825|Deal x damage divided as you choose to any number of monsters or players, where x is the number of loot cards discarded to play this.
+826|Roll- Gain x¢, where x is 2 times the result.
+827|Reroll any number of items you control.
+828|•Deal 1 damage to a monster or player.
+829|•Add or subtract 1 from a roll.
+830|•Cancel the ↷ or $ ability of an item or a loot being played.
+831|Loot 2, then loot 2 for each player that died this turn.
+832|When this is put in a monster slot, expand monster slots by 1.
+833|-Ambush-
+834|(This becomes a monster in a monster slot not being attacked. The active player must make an additional attack on it this turn.)
+835|Rewards: 13¢
+836|Choose a player. Until the start of their next turn, their character is named Cow and loses all abilities and each item they control is named Trash and loses all abilities, except eternal.
+837|Choose a player. Prevent the next instance of damage they would take this turn. When that damage is prevented, deal that much damage to a monster or another player.
+838|Choose a player. Till the start of their next turn, their character is named Chicken and must be attacked once by other active players on their turns if able. The chosen player has 3+ DC for the attacks.
+839|Players can be attacked till end of turn. They have 4+ DC for the attack.
+840|At the end of the turn this was played, if a non-active player died, return this to the hand of the player who played it.
+841|As this enters play, this becomes a soul. Give it to another player.
+842|Other players may attack you. You have 4+ DC for the attack.
+843|When a player kills you, give this soul to that player.
+844|Kill all players.
+845|Each player gains +1 treasure, then you gain +1 treasure.
+846|Cancel the ↷, $, or triggered ability of an item or a loot being played that targets you or something you control. If you do, deal 2 damage to the player who controlled the item or loot being played.
+847|Cancel a loot being played and put it in your hand.
+848|When a soul enters your control, give this item to another player.
+849|You may purchase the top card of the treasure discard as though it were a shop item.
+850|Roll- Change the result of the next 4 dice rolls made this turn to this result.
+851|Choose a non-eternal item. It becomes a room. Expand room slots by 1 and put it in the new slot. (Its no longer an item and isn't controlled by any player. The active player can activate its abilities. Abilities that refer to "you", or don't specify a target, target the active player.)
+852|When this is attacked, reveal the top card of the monster deck. This becomes a copy of that card, then gains "If this would leave play, the active player puts it in their hand instead."
+853|Rewards: ?
+854|Rewards: 1¢
+855|Each time the attacking player rolls an attack roll of 3, they must steal a loot card from another player at random.
+856|Rewards: 3¢
+857|Each time the attacking player rolls an attack roll of 5, they take 1 damage.
+858|When this dies, the active player may attack the monster deck an additional time.
+859|Rewards: 4¢
+860|When this dies, expand monster slots by 1.
+861|When this dies, the active player deals 3 damage to a player.
+862|Rewards: 6¢
+863|This takes no combat damage on attack rolls of 6.
+864|Combat damage this deals is increased by 1 on attack rolls of 2.
+865|When this dies, the active player recharges each item they control.
+866|Rewards: +1 treasure
+867|When this dies, expand the shop slots by 1.
+868|Rewards: 7¢
+869|Each time this deals combat damage to a player, they lose 2¢.
+870|Rewards: Roll- Gain x¢
+871|When this dies, it deals 1 damage to each player.
+872|Combat damage this deals is doubled on attack rolls of 1.
+873|When this dies, the active player must make an additional attack.
+874|When this dies, the active player chooses a player. They lose 7¢.
+875|Monsters have +1 DC.
+876|This can't be attacked.
+877|When another monster dies, this dies.
+878|When this dies, it deals 1 damage to the player who killed it.
+879|Rewards: Roll- Loot x
+880|When this dies on an attack roll of 6, double its rewards.
+881|When this dies, the active player chooses a player. That player destroys a soul they control.
+882|Rewards: Loot 3
+883|When this dies, the active player forces a player to discard 2 loot cards.
+884|Damage this deals to the active player is also dealt to the player to their left.
+885|When the attacking player rolls an attack roll of 6, cancel everything that hasn't resolved and end the turn.
+886|When this dies, the active player may steal a non-eternal item another player controls.
+887|When this dies, the active player may look at a player's hand.
+888|Damage dealt to this is also dealt to the player to the active player's right.
+889|Damage dealt to this is also dealt to the player to the active player's left.
+890|Each time a player rolls a 1, they gain 1¢.
+891|Each time a player rolls a 5, they loot 1.
+892|Each time a player rolls a 6, they heal 1 HP.
+893|Each time a player rolls a 2, they may recharge an item.
+894|Each time a player rolls a 4, they gain 2¢.
+895|Each time a player rolls a 1, they lose 2¢.
+896|Each time a player rolls a 2, they take 2 damage.
+897|Each time a player activates an item, they take 1 damage.
+898|Each time a player rolls a 5, they discard a loot card.
+899|When the active player rolls a 6, cancel everything that hasn't resolved and end the turn.
+900|Each time a player rolls a 4, each monster gains +1 AT till end of turn.
+901|1: Take 3 damage.
+902|2-3: Discard 2 loot cards.
+903|4-5: Gain 7¢.
+904|Expand monster slots by 1.
+905|The active player may attack an additional time this turn.
+906|Expand shop slots by 2.
+907|Put any number of non-event monster cards in discard on top of the monster deck.
+908|Look at the top 6 cards of the loot deck. Put them back in any order, then loot 1.
+909|•Put this into discard.
+910|•Loot 2. Take 1 damage.
+911|•Take 2 damage. Search the treasure deck for a Guppy item, gain it, then shuffle the treasure deck.
+912|3-4: Gain 3¢.
+913|5-6: Gain 6¢.
+914|3-4: Loot 2.
+915|1-2: Gain +1 treasure.
+916|3-4: Gain 5¢.
+917|5-6: Gain 7¢.
+918|5-6: Loot 2.
+919|5-6: Take 2 damage.
+920|Take 2 damage!
+921|Each player take 2 damage!
+922|The active player must attack the monster deck 2 times this turn.
+923|Choose a player with the most ¢ or tied for the most. That player loses all their ¢.
+924|1-3: Take 1 damage.
+925|4-5: Take 2 damage.
+926|6: Search the treasure deck for a Guppy item, gain it, then shuffle the treasure deck.
+927|At the end of your turn, discard 2 loot cards.
+928|-Curse-
+929|(When this enters play, give this to a player. When they die, they put this into discard.)
+930|At the end of your turn, lose 4¢.
+931|When you die, destroy a soul you control.
+932|At the start of your turn, take 1 damage.
+933|While this is at 2 HP or less, it has +1 DC.
+934|Each time this would take damage, the active player rolls-
+935|1: Prevent that damage.
+936|While this is at 1 HP, it has +1 AT.
+937|When this dies, after gaining rewards, the active player rolls- 1 or
+938|6: Put this on top of the monster deck.
+939|Every other time this takes damage each turn, it gains +1 DC till end of turn.
+940|Each time the attacking player activates an item, they take 1 damage.
+941|Each time this deals combat damage, it heals 1 HP.
+942|Each time the attacking player rolls an attack roll of 1, this heals 2 HP.
+943|This takes no combat damage on attack rolls of 4 or 5.
+944|When this dies, search the monster deck for a card named The Bloat and put it in a monster slot not being attacked, then shuffle the monster deck.
+945|Each time this deals combat damage, it deals 1 damage to each non-active player.
+946|Each time this takes damage, it gains +1 AT till end of turn.
+947|When this is at 1 HP, it has +2 DC.
+948|Each time the attacking player rolls an attack roll of 1, each monster gains +1 DC till end of turn.
+949|Each time this deals combat damage to a player, they discard a loot card.
+950|When this dies, the active player skips their next turn.
+951|When this dies, the active player deals 2 damage divided as they choose to any number of monsters or players.
+952|Rewards: 8¢
+953|When this dies, the active player kills a player.
+954|Each time this deals combat damage,each player loses 4¢.
+955|Rewards: 9¢
+956|When this dies, the active player rolls-
+957|1-3: Each player takes 1 damage.
+958|4-6: Each player takes 2 damage.
+959|When this dies, the player that killed it discards their hand.
+960|When an attack is declared on this, the active player chooses a player. That player discards 2 loot cards.
+961|Each time this takes combat damage on an attack roll of 6, deal 1 damage to the player to the active player's left.
+962|Each time this takes combat damage, it deals 1 damage to the attacking player.
+963|Each time the attacking player rolls an attack roll of 6, they choose a living player. That player dies.
+964|Rewards: +2 treasure
+965|When this dies, the active player may choose another player. They give you a soul they control.
+966|Other monsters have +1 DC.
+967|When this dies, put it in the monster deck 6 cards from the top.
+968|When this dies on an attack roll of 6, the active player must make an additional attack on the monster deck.
+969|Each time this deals combat damage, the attacking player has +1 to their next attack roll this turn.
+970|The attacking player also deals combat damage to this on attack rolls of 1.
+971|Monsters have +1 AT.
+972|Each time the attacking player rolls an attack roll of 3, this gains +1 DC till end of turn.
+973|Each time this takes combat damage, the attacking player has -1 to their next attack roll this turn.
+974|1-3: Look at the top 3 cards of the monster deck and put them back in any order. You may attack an additional time this turn.
+975|4-6: Take 1 damage.
+976|1-2: You must make an additional attack on the monster deck.
+977|5-6: Gain +1 treasure.
+978|Your max hand size is 2. (Discard down to 2 cards at the end of your turn.)
+979|You can't recharge more than 1 item during your recharge step.
+980|When this is at 2 HP or less, it has -1 DC.
+981|Each time this takes damage, the next attack roll this turn has -2.
+982|Each time this takes damage, it gains +1 DC till end of turn.
+983|Each time the attacking player rolls an attack roll of 2, they take 2 damage.
+984|Each time the attacking player rolls an attack roll of 6, cancel everything that hasn't resolved and end the turn.
+985|Each time this deals combat damage, it deals 1 damage to each other monster.
+986|When this reaches 1 HP, the active player rolls-
+987|1-4: This takes 1 damage.
+988|5-6: This heals 2 HP.
+989|Each time the attacking player rolls an attack roll of 1, this gains +2 AT till end of turn.
+990|Each time this takes damage, it deals 1 damage to each non-active player.
+991|When this dies, expand monster slots by 2.
+992|Each time the attacking player rolls an attack roll of 6, they take 1 damage.
+993|Each time a player rolls a 6, they may look at the top 3 cards of any deck and put them back in any order.
+994|When this dies, expand monster slots by 2. The active player may attack an additional time this turn.
+995|Each time a player rolls a 4, each player takes 1 damage.
+996|Each time a player rolls a 3, each monster heals 2 HP.
+997|1: Gain +2 treasure.
+998|2-3: Gain +1 treasure.
+999|4-6: Loot 2.
+1000|1-2: Prevent the next 2 damage you would take this turn. You may attack an additional time this turn.
+1001|3-5: Gain 7¢.
+1002|3-4: Take 1 damage. Loot 1.
+1003|5-6: Take 1 damage. Gain +1 treasure.
+1004|Discard 2 loot cards.
+1005|Reveal cards from the top of the monster deck till you reveal 2 boss cards. Put them in one or more monster slots not being attacked and the rest into discard. The active player must make an additional attack on one of them this turn.
+1006|At the end of your turn, deactivate each item you control and your character.
+1007|You must attack on your turn if able.
+1008|Each time the active player deals damage to this, they roll-
+1009|1-2: They take 1 damage.
+1010|3-4: Each player takes 1 damage.
+1011|5-6: This takes 1 damage.
+1012|Each time this deals combat damage, the active player rolls-
+1013|1-3: Deal 1 damage to the player to your right.
+1014|4-6: Deal 1 damage to the player to your left.
+1015|When this dies, look at the top 5 cards of the monster deck and put them back in any order.
+1016|The first time this would die each turn, prevent death. This heals 2 HP and gains +1 DC and -1 AT till end of turn.
+1017|The active player must attack this once each turn if able.
+1018|When this dies, expand monster slots by 2. The active player may attack the monster deck an additional time.
+1019|When a player gains this soul, choose a player who controls the most souls or tied for the most. That player wins.
+1020|Rewards: <3
+1021|Each time this takes damage, the active player chooses a living player. This deals 1 damage to that player.
+1022|Each time this takes damage, it also deals 1 damage to a player of your choosing.
+1023|When this is put into an active slot or dies, it deals 2 damage to another player at random.
+1024|When a player gains this soul, choose a player with the most souls or tied for the most. That player wins.
+1025|Each player gives their hand to the player to their left.
+1026|Each player gives a character and an eternal item they control to the player to their right.
+1027|Recharge each eternal item and each character.
+1028|Each time a player dies, put 2 counters on this.
+1029|This has +1 AT for each counter on it.
+1030|While this has 6+ counters on it, the active player must attack this once each turn if able.
+1031|Rewards: Loot 1 for each counter on this.
+1032|When the attacking player misses an attack roll, cancel the attack and put this on the bottom of the monster deck.
+1033|If this would die, if it has fewer than 2 counters on it, instead put a counter on it, it heals to full HP, the active player gains its rewards, cancels their attack, and deals 2 damage to a player chosen at random.
+1034|This is named The Bloat while not in play.
+1035|When this dies, the active player chooses another player and puts a HP counter on a non-eternal item they control. (HP counters give the ability "You have +1 HP.")
+1036|This is also named Mom's Heart!
+1037|Each time this takes damage, it gains +1 AT till the end of the turn.
+1038|6: Put this on top of the monster deck. foursouls.com
+1039|When this dies, the active player must make an additional attack
+1040|HP 4 DC 4+ AT 1
+1041|Rewards 6¢
+1042|1: Prevent that damage. foursouls.com
+1043|Each player must attack this on their turn.
+1044|When this dies, choose a player. That player skips their next turn.
+1045|When this dies put an egg counter on the active player.
+1046|When a player with an egg counter dies and this is in discard, remove their egg counters and put this back into an active monster slot.
+1047|Rewards: Loot 4
+1048|Each time a player makes an attack, add a counter to this.
+1049|This gains +1 DC and +1 AT for each counter it has.
+1050|At the start of the turn, if this has 6+ counters, kill it and the active player.
+1051|Put each monster into discard, then expand monster slots by 1.
+1052|When this dies, choose another monster and player. They die.
+1053|When the attacking player rolls an attack roll of 1, each player dies.
+1054|When this dies, each other monster dies.
+1055|Each time you would deal damage while you control this soul, roll-
+1056|Rewards: Loot 6
+1057|While you control this soul, your death penalty item is chosen at random.
+1058|Rewards: 18¢
+1059|At the start of each turn, the active player rolls-
+1060|1-2: Put all cards in another monster slot into discard.
+1061|3-4: Put the top card of the monster deck in another monster slot.
+1062|5-6: Monsters gain +1 DC till end of turn.
+1063|At the start of each turn or each time this deals combat damage, the active player deals 1 damage to a player chosen at random.
+1064|Each time the attacking player rolls an attack roll of 1, expand monster slots by 1.
+1065|While this is at 2 HP or less, it has -1 DC.
+1066|When this would die, prevent its death, put a counter on it, and the active player gains its rewards. Then, if this has 6+ counters, put this into discard.
+1067|-Indomintable-
+1068|1-2: Expand monster slots by 1.
+1069|3-4: Expand monster slots by 2.
+1070|5-6: Expand monster slots by 3.
+1071|1-2: Put a gut counter on the active player.
+1072|Players with gut counters on them have 3+ and can be attacked.
+1073|Each time this takes damage, put a spider counter on it.
+1074|When this dies, the active player deals x damage divided as they choose to any number of players, where x is the number of spider counters on this.
+1075|When this dies, it deals 2 damage to a non-active player chosen at random.
+1076|Each time this deals combat damage to the attacking player, it deals 1 damage to each other player.
+1077|This takes no combat damage on every other attack roll made against it.
+1078|Each time this takes damage, the active player chooses another player. That player takes 1 damage.
+1079|When this dies, look at the top 5 cards of the loot deck and put them back in any order.
+1080|Each time a player declares an attack, the active player rolls-
+1081|1-2: This deals 1 damage to that player.
+1082|When this dies, expand monster slots by 1. The active player must make an additional attack.
+1083|Each time a player rolls a 3, each monster gains -1 DC till end of turn.
+1084|Each time a monster dies, the active player may make an additional time this turn.
+1085|At the end of each turn, the active player loots 1.
+1086|Each time a monster dies, the active player may gain 3¢.
+1087|When this dies, after gaining rewards, choose another player. They gain 10¢.
+1088|When this dies, after gaining rewards, choose another player. They roll and gain ¢ equal to the result.
+1089|When this dies, after gaining rewards, choose another player. They gain 5¢.
+1090|Each time the attacking player rolls an attack roll of 6, they deal 1 damage to a player.
+1091|When this dies, after gaining rewards, choose another player. They loot 1.
+1092|When this dies, after gaining rewards, choose another player. They recharge an item they control.
+1093|Rewards: 2¢
+1094|When this dies, after gaining rewards, choose another player. They gain +1 treasure.
+1095|When this dies, after gaining rewards, choose another player. They loot 2.
+1096|When this dies, after gaining rewards, choose another player. They loot 3.
+1097|Each time the attacking player misses an attack roll, this heals 1 HP.
+1098|If a player would roll a dice, they instead roll 2 dice. The player to their left chooses one of the rolls as the result.
+1099|Each time a monster dies, expand monster slots by 1.
+1100|Each time a monster dies, this deals 3 damage to a player chosen at random.
+1101|Choose another player. You and that player each gain +1 treasure.
+1102|Choose a player. They take 2 damage. Put this in the monster deck 4 cards from the top.
+1103|Choose a player or monster, then roll-
+1104|1-4: You and that player or monster each take 2 damage.
+1105|5-6: That player or monster takes 4 damage.
+1106|Choose another player. Roll-
+1107|1-2: Steal 5¢ from them.
+1108|3-4: Steal a loot card from them at random.
+1109|5: Steal a non-eternal item they control.
+1110|6: Steal a soul they control.
+1111|Choose a player. You must make an additional attack against them. They have 4+ DC for the attack.
+1112|When that player dies this turn, they give the active player the item they would destroy for the death penalty.
+1113|Each player who controls the most items or tied for the most dies. Put this in the monster deck 6 cards from the top.
+1114|Each player rolls-
+1115|1-2: They skip their next turn.
+1116|Each time a monster dies, discard a loot card and lose 1¢.
+1117|(When this enters player, give this to a player. When they die, they put this into discard.)
+1118|At the end of your turn, discard x loot cards and lose x¢, where x is the number of souls you control.
+1119|Monsters have +1 AT on your turn.
+1120|You can't gain souls.
+1121|If this would be put into discard, instead give it to another player.
+1122|Each time this takes damage, the active player rolls-
+1123|1-2: You take 1 damage.
+1124|3-4: The player to your left takes 1 damage.
+1125|5-6: The player to your right takes 1 damage.
+1126|This only takes combat damage on attack rolls of 2.
+1127|When the attacking player makes their 2nd attack roll this turn, after combat damage, cancel the attack.
+1128|When an attack is declared on this, each non-active player discards a loot card.
+1129|When this dies, the active player kills up to 3 other players.
+1130|Each time this takes damage, it gains -1 DC till end of turn.
+1131|When an attack is declared on this, the active player chooses another player. That player must make an attack roll against this after each attack roll the active player makes this attack. If this dies this turn, that player gains +1 treasure.
+1132|Each time a player rolls a 1, they loot 1
+1133|When this dies, search the monster deck for a curse card and put it in a monster slot not being attacked, then shuffle the monster deck.
+1134|When this dies, each player gives their hand to the player to their left.
+1135|When this would deal combat damage to the active player, prevent it, then this deals 1 damage to a player chosen at random.
+1136|The active player may attack other players. Attacked players have 4+ DC.
+1137|When this would take damage, each living player votes either whip or whiff- If whip wins, prevent the damage this would take and each non-active player takes 1 damage.
+1138|If whiff wins or there is a tie, the active player loots 1.
+1139|If the active player would gain this soul, they instead choose another player. That player gains this soul.
+1140|Players can be attacked and have 4+ DC.
+1141|At the end of each turn, if the active player is the only living player, they win.
+1142|-Indomitable-
+1143|After each attack roll the active player makes against this, each other player in turn order makes an attack roll against this.
+1144|The player who kills this gains its rewards.
+1145|Rewards: 40¢
+1146|When an attack is declared on this, put each other monster into discard.
+1147|When this dies, put a card named The Harbingers from outside the game in a monster slot not being attacked.
+1148|Each time this would take damage, prevent it, then roll-
+1149|1-2: Cancel an attack against this.
+1150|3-6: Gain 3¢.
+1151|Rewards: 25¢
+1152|At the start of each turn, the active player rerolls a shop item, then deals 1 damage to a player chosen at random.
+1153|Rewards: Steal a shop item
+1154|The first time a player dies each turn, each living player votes for a living player. Each player with the most votes or tied for the most dies.
+1155|Each time this takes damage, this deals 1 damage to a player chosen at random.
+1156|When this dies, if it dealt combat damage to a player this turn, put it in a monster slot at the end of the turn.
+1157|When this dies, choose another player. They die.
+1158|At the end of each turn, if the active player played a loot card this turn, this deals 1 damage to them.
+1159|At any time the active player could purchase an item, they may roll-
+1160|1-4: They must make an additional attack against this.
+1161|5-6: The next shop item they purchase this turn costs 0¢.
+1162|3-4: Kill the player to your right.
+1163|5-6: Kill the player to your left.
+1164|Rewards: This kills you!
+1165|At the start of each turn, the active player chooses another player. If this would die this turn, instead cancel an attack against this, the chosen player dies, this heals to full HP, then the active player loots 3.
+1166|Each player rolls 3 times- Each player who rolls the highest sum or tied for it gains +1 treasure. Each player who rolls the lowest sum or tied for it dies. Each player gains 1¢.
+1167|Everyone is a winner
+1168|Each player may discard a loot card. If they don't, they take 1 damage. Repeat this process till there are 1 or fewer living players.
+1169|1-4: You die. :(
+1170|5-6: This becomes an item with "When you would roll a 1, you may change the result to a 2 or 3" and loses all other abilities. Gain it.
+1171|When this enters play, it becomes an item. The active player gains it.
+1172|At the end of your turn, gain 10¢.
+1173|When another player kills you, give this to them.
+1174|1-4: Skip your next turn.
+1175|5-6: This becomes an item with "+1 HP" and loses all other abilities. Gain it.
+1176|While you control 1 or more non-eternal items, monsters have +1 DC on your turn.
+1177|$: Destroy an item you control: Give this to another player.
+1178|Each player votes for 2 different players. Each player with the most votes or tied for the most dies.
+1179|The players to the active player's left and right take 2 damage.
+1180|Search the monster deck for any number of cards named The Bloat and put them in one or more monster slots not being attacked. Shuffle the monster deck.
+1181|Other players may attack you. You have 3+ DC for the attack.
+1182|Each time this takes damage, put a counter on it.
+1183|While this has 5+ counters on it, it has -2 DC.
+1184|At the end of each turn, the active player discards a loot card.
+1185|Attack rolls of 1 against this count as a hit and the combat damage it takes on them is doubled.
+1186|Rewards: Loot 3 + gain 6¢
+1187|Each time the attacking player rolls an attack roll of 1, they roll- They take damage equal to the result.
+1188|Each time this kills a player, put a counter on it. This gains +1 AT.
+1189|Each time a player dies, put a counter on this.
+1190|This has +1 HP for each counter on it.
+1191|Rewards: Gain +1 treasure for each counter on this.
+1192|Each time a monster takes damage, monsters gain +1 DC till end of turn.
+1193|When this enters play, expand monster slots by 1. The active player must make an additional attack this turn.
+1194|At the end of the turn, put this card in the monster deck 4 cards from the top.
+1195|When this dies, it becomes an item with "+1 HP" and loses all other abilites. The active player gains it.
+1196|When the attacking player misses an attack roll, cancel the attack.
+1197|When an attack is declared on this, put a counter on it.
+1198|When the 3rd counter is put on this, this dies. Each player takes 3 damage.
+1199|When this dies, this becomes and item with "↷: Destroy this. If you do, kill a player or monster" and loses all other abilities. The active player gains it.
+1200|Rewards: "Oh, yeah!"
+1201|At the end of each turn, put a counter on this.
+1202|When the 12th counter is put on this, choose a player who controls the most souls or tied for the most. That player wins.
+1203|Rewards: Take an extra turn after this one
+1204|Each time a monster dies, put a counter on this. Then, if this has 6+ counters, it dies.
+1205|The active player must attack the monster deck once each turn if able.
+1206|This has -1 DC for each counter on it.
+1207|The active player loots +1 during their loot step.
+1208|Rewards: Loot 10
+1209|When this dies, after gaining rewards, if it had no counters on it, put a counter on it, and put it in a monster slot not being attacked.
+1210|This has +2 AT while it has a counter on it.
+1211|Rewards: Loot 5
+1212|When this dies, expand monster slots, shop slots, or room slots by 1.
+1213|When this dies, the active player deals 1 damage each to a monster, player, and themselves.
+1214|At the start of each turn the active player rolls-
+1215|1-2: They must attack this this turn.
+1216|When this deals combat damage, cancel everything that hasn't resolved and end the turn.
+1217|When this dies on an attack roll of 4, the active player must make an additional attack on the monster slot this was in.
+1218|While this is at 2 HP or less, it has +2 DC.
+1219|Each time a player misses an attack roll, they roll-
+1220|At the end of each turn, the active player moves this to another monster slot.
+1221|1-2: Take 3 damage.
+1222|5: Loot 4.
+1223|6: Reroll an item you control. Gain +1 treasure.
+1224|•Gain 6¢. Take 1 damage.
+1225|•Take 2 damage. Search the loot deck for a loot card, put it in your hand, then shuffle the loot deck.
+1226|Expand monster slots by 2. The active player must make an additional attack on a monster in one of those slots this turn.
+1227|1-3: Destroy a non-eternal item you control chosen at random.
+1228|At the end of each turn, if this wasn't attacked, put a counter on it.
+1229|At the start of each turn, this deals damage equal to the number of counters on it divided as the active player chooses to any number of players.
+1230|While this is at 2 HP or less, it has +1 AT.
+1231|This takes no combat damage on attack rolls of 5 or 6.
+1232|6: Put this in a monster slot 1 card from the top.
+1233|Monsters have +1 HP while this is covered.
+1234|At the start of each turn, the player to the active player's left puts the top card of the monster deck in a monster slot.
+1235|Each time a player rolls a 1, this gains +2 HP till end of turn.
+1236|Each time the attacking player misses an attack roll, they roll 2 dice- If the results are the same, they die!
+1237|Each time this takes damage, it gains +2 AT till end of turn.
+1238|Rewards: +1 tresure
+1239|Each time a player rolls a 1, each monster gains +1 AT till end of turn.
+1240|When this dies, the active player discards their hand.
+1241|When this dies, the active player chooses a player. That player takes 1 damage, then deals 1 damage to a player.
+1242|Each time this takes damage, flip the next attack roll this turn. (The roll becomes 7 - the current result.)
+1243|Each time this takes damage, put a counter on this.
+1244|Other monsters have +1 DC for each counter on this.
+1245|Each time this takes damage, the active player puts a poo counter on a non-eternal item. That item loses all abilities for as long as it has a poo counter on it.
+1246|Each time this deals combat damage, each player votes right or left- If right wins, the player to the active player's right takes 1 damage. Otherwise, the player to the active player's left takes 1 damage.
+1247|When an attack is declared on this, non-active players can't play loot cards or activate abilities till end of turn.
+1248|When this dies, search the monster deck for a card named Dingle or Dangle, put it in a monster slot not being attacked, then shuffle the monster deck. The active player must make an additional attack on it this turn.
+1249|Each time this deals combat damage, it deals 1 damage to a monster chosen at random.
+1250|After each attack roll against this, note its result till end of turn.
+1251|Each time the active player rolls a number noted by this, they take 1 damage.
+1252|Other monsters have +1 HP.
+1253|When an attack is declared on this, expand monster slots by 1.
+1254|The third time a player rolls a 6 each turn, kill all players.
+1255|Each time a player would roll a 5, change the result to a 6.
+1256|When this dies, the active player may choose 2 other players. They each destroy a soul they control.
+1257|While the active player controls 2 souls, monsters have +1 DC. If the active player controls 3+ souls, monsters have +2 DC instead.
+1258|While this soul is controlled, players need to control at least 5 souls to win.
+1259|At the end of each turn, if the active player is the only living player, this dies.
+1260|Players can be attacked and have 4+ DC. The active player may attack any number of times.
+1261|Each time a player dies, this takes 2 damage.
+1262|When an attack is declared on this, put a gold counter on a non-eternal item.
+1263|When this dies, the active player may steal an item with a gold counter on it.
+1264|When this dies, each player destroys each soul they control, then each player gains +2 treasure and loots 6.
+1265|As this enters play, reveal cards from the top of the monster deck until you reveal 3 non-event monster cards. This has the HP, DC, and AT of the first, gains the abilities of the second, and has the rewards of the third. Put the revealed cards outside the game. When this leaves play, put them into discard.
+1266|When this enters play, each player gives their hand to the player to their right.
+1267|When this dies, put it in the monster deck 4 cards from the top.
+1268|At the start of each turn, put a counter on this.
+1269|This has -1 HP for each counter on it.
+1270|Each time a player rolls an attack roll of 1, this deals 2 damage to each player.
+1271|3: Gain 1¢.
+1272|4: Loot 1.
+1273|5: Gain 5¢
+1274|All non-active players secretly decide together on which non-active player is guilty till end of turn. Then, the active player chooses a non-active player. If the chosen player is guilty, they die and the active player gains +1 treasure. Otherwise, the guilty player gains +1 treasure and the active player skips their next turn.
+1275|1-3: Choose another monster at random. Put it into discard.
+1276|4-6: They must attack this this turn.
+1277|Each time this takes damage, it deals 1 damage to the active player.
+1278|Each time a player plays a loot card, put a counter on this.
+1279|Each time this would take damage while it has counters on it, prevent it. Remove a counter from this, and the active player loots 1.
+1280|When this reaches 1 HP, put a HP counter on a monster chosen at random, then put a AT counter on a monster chosen at random.
+1281|Each time a monster dies, this deals 1 damage to each other monster and each player.
+1282|At the start of each turn, put a AT counter on another monster chosen at random. (AT counters give the ability "This has +1 AT.")
+1283|When this dies, the active player must make an additional attack against another player. They have 4+ DC for the attack.
+1284|At the start of each turn, put a spider counter on a character chosen at random. Then, the active player rolls for each spider counter on their character-
+1285|Each character with a spider counter has ↷: Remove a spider counter from this."
+1286|If this would die, except on an attack roll of 6, prevent death. This heals to full HP, gains +1 DC and +1 AT till end of turn, and the active player gains its rewards.
+1287|At the start of each turn, each player votes naughty or nice. If naughty wins, the active player must attack this this turn.
+1288|Each time the attacking player rolls the same attack roll result twice in a row on the same turn, this deals 1 damage to each other monster.
+1289|This has +1 AT for each curse the active player controls.
+1290|When an attack is declared on this, reveal cards from the top of the monster deck till you reveal a curse card. Gain it, then put the rest on the bottom of the deck in a random order.
+1291|Rewards: 10¢
+1292|At the start of each turn, each player chooses a different number between 1 and 6 in turn order. Till end of turn, each time a player's chosen number is rolled, they take 1 damage.
+1293|Damage this would take is reduced by 1.
+1294|If an attack roll made against this is less than or equal to the last attack roll made against it this turn, the roll counts as a miss.
+1295|Before each attack roll against this is rolled, the players to the active player's left and right each choose a number between 1 and 6. If the next attack roll is one of those numbers, it counts as a miss.
+1296|Each time a player rolls a 1, put each other monster into discard.
+1297|When this dies, the active player puts an eternal counter on an item. (Eternal counters give the ability "eternal.")
+1298|Each time this takes damage, cancel an attack against this if able. The active player loots 1 and moves this to another monster slot.
+1299|This doesn't heal at the end of each turn.
+1300|Rewards: Deal 2 damage to a monster or player
+1301|If a player would destroy an item for the death penalty, they put it in a shop slot instead.
+1302|Each time a player deals damage to this, they loot 1.
+1303|When an attack is declared on this, each non-active player teams up with the attacking player.
+1304|Each time a player attacking or controlling this takes damage, this deals 1 damage to each other monster.
+1305|If this would be killed by another player while it's an item, prevent death. That player steals this instead.
+1306|Rewards: If this is a monster, it becomes an item with familiar. Gain it
+1307|When an attack is declared on this, this gains +1 HP for each loot card in the active player's hand till end of turn.
+1308|As this enters play, it becomes an item. The active player gains it.
+1309|When this item enters your control, gain 2¢, then roll-
+1310|1-4: Give this to the player to your left.
+1311|5: Destroy this, then take 3 damage.
+1312|6: This becomes a soul.
+1313|When you die, each other player gains +1 treasure.
+1314|Shop items the active player purchases cost 3¢ less.
+1315|Each time a player purchases a shop item, put counters on this equal to the amount of ¢ they paid.
+1316|Rewards: Gain 1¢ for each counter on this
+1317|While this is a soul, it has +1 DC and can be attacked.
+1318|If this would die while it is a soul, prevent death. The active player gains its reward and steals it instead.
+1319|Each player votes for another player. The player with the most votes may steal a soul from another player. If there is a tie, the active player chooses a player tied for the most votes.
+1320|When this enters play, the active player secretly puts this back in the monster deck at least 3 cards from the top. If this is the second time a card named Keeper's Resting Place resolves this game, this becomes a soul instead and the active player gains it.
+1321|Destroy each item and put each monster and each room into discard.
+1322|foursouls.exe
+1323|foursouls.exe has stopped working A problem has caused the program to stop working correctly. Please contact helpcenter@maestromedia.com for support.
+1324|Close program
+1325|Choose three different players at random. The first puts a HP counter on a non- eternal item they control. The second puts a AT counter on a non-eternal item they control. The third puts an eternal counter on an item they control.
+1326|If the attacking player would roll an attack roll against this, they instead roll x dice, where x is the number of souls they control plus 1. Choose the lowest as the result.
+1327|1-3: Deal 2 damage to a player chosen at random.
+1328|4-6: Deal 2 damage to a monster chosen at random.
+1329|The first player to control 2 or more Guppy items gains this soul.
+1330|The first player to have 25¢ or more gains this soul.
+1331|The first player to have 10 or more loot cards in their hand gains this soul.
+1332|The first time a player controls their 3rd soul, the active player chooses a player who controls the fewest souls or tied for fewest. That player gains this soul.
+1333|When the 6th counter is put on this, the active player gains this soul.
+1334|The first time a player controls 4 items, the active player chooses a player who controls the fewest items for tied for fewest. That player gains this soul.
+1335|Each time a player gains a treasure, put a counter on this.
+1336|Each time a player kills a monster, put a counter on this.
+1337|The first active player to roll a 1 three times on the same turn gains this soul.
+1338|If this would die, instead put a counter on this, the active player gains +1 treasure, cancels their attack, and this heals to full HP. If this has 4+ counters, flip it.
+1339|When this is flipped to this side or attacked, each player rolls-
+1340|Each player who rolls the lowest or tied for the lowest dies.
+1341|$: Pay 2 HP:
+1342|Steal an item from the shop.
+1343|3-4: Gain 2¢
+1344|5: Loot 2
+1345|6: Gain +1 treasure. Put this into discard.
+1346|$: Pay 1 HP: Roll-
+1347|1-2: Loot 2.
+1348|3-5: Loot 1.
+1349|6: Take 1 damage.
+1350|$: Discard a loot card: Roll. If the discarded card had "bomb" in its name, roll 3x instead-
+1351|1-4: Deal 1 damage to a monster or player.
+1352|$: Discard a loot card: Roll. If the discarded card had "key" in its name, roll 3x instead-
+1353|$: Pay 1 HP:
+1354|2: Gain 1¢
+1355|3: Gain 2¢.
+1356|4: Gain 5¢.
+1357|5: Gain 7¢
+1358|6: Gain 15¢. Put this into discard.
+1359|3: Loot 1.
+1360|4: Loot 2.
+1361|5: Loot 3.
+1362|6: Loot 6. Put this into discard.
+1363|$: Pay 2¢:
+1364|Put each shop item or each monster not being attacked into discard.
+1365|$: Discard a loot card: Roll-
+1366|3: Gain 4¢.
+1367|6: Gain +1 treasure and loot 1.
+1368|At the start of the turn, the active player may pay HP until they have 1 HP. If they do, each time a monster dies this turn, they gain +1 treasure.
+1369|Each time the active player attacks the top of the monster deck, after putting it in a monster slot, they may cancel their attack.
+1370|At the start of each turn, the active player gains 3¢.
+1371|Shop items the active player purchases cost 5¢ less.
+1372|Each time a player declares an attack, before choosing what to attack, they may look at the top 3 cards of the monster deck and put them back in any order.
+1373|Rewards are doubled.
+1374|Each time a player would roll a 1 or 6, they may reroll it.
+1375|Players have +1 HP.
+1376|Players have +1 AT.
+1377|At the start of the turn, the active player may reroll an item they control.
+1378|When this enters play, the active player rerolls each item they control.
+1379|At the end of the turn, put this into discard.
+1380|When this enters play, each player discards their hand and loots 3.
+1381|When this enters play, put each shop item into discard.
+1382|When this enters play, each player rerolls each of their items.
+1383|When this enters play, put each monster into discard.
+1384|When this enters play, reroll each item in play, each player discards their hand and loots 3, put each monster into discard.
+1385|The active player may attack other players. Attacked players have 3+ DC.
+1386|When a player dies, if that player was attacked this turn, that player gives the active player the item they would destroy for the death penalty.
+1387|The active player may attack other players. Attacked players have 5+ DC.
+1388|Each time a player dies, each other player gains 4¢.
+1389|At the end of the turn, the active player loses 2¢.
+1390|At the end of the turn, the active player discards a loot card.
+1391|Each time a monster dies, the active player rolls-
+1392|4-6: They must make an additional attack this turn.
+1393|If a player would gain any number of ¢, instead each player gains that much ¢.
+1394|Each time a player gains a soul, they skip their next turn.
+1395|Players who control the most items or tied for the most may only recharge one item during the recharge step.
+1396|While any player controls a soul, players who control the most souls or tied for the most must pay each other player 2¢ to attack.
+1397|Players who control the fewest souls or tied for fewest have +1 AT and may attack an additional time on their turn.
+1398|Players who control the fewest souls or tied for fewest may purchase a shop item for 0¢ on their turn.
+1399|1-2: Put a monster into discard and replace it with the top card of the monster deck.
+1400|3-4: Reroll an item you control.
+1401|5: Discard your hand and loot 3.
+1402|6: Do all of the above.
+1403|Each time a player loots, they take 1 damage.
+1404|At the end of the turn, if the active player has 1 or fewer loot cards in their hand, they take 1 damage.
+1405|At the end of the turn, the active player deactivates their character.
+1406|Each time a player dies, each other player loots 1.
+1407|Players can't gain souls.
+1408|Monsters have +1 HP.
+1409|The active player must attack each turn if able.
+1410|The first time the active player declares an attack each turn, they must attack an additional time this turn.
+1411|Each time a monster dies, the player who killed it kills another player.
+1412|Each time a player rolls a 1, they take 1 damage.
+1413|At the end of the turn, if the active player didn't purchase a shop item, they discard their hand.
+1414|Players can't activate more than one ability each turn.
+1415|Players can't play more than one loot card each turn.
+1416|When a player dies, before paying penalties, they must destroy an item they control.
+1417|Each time a player deals damage to a monster, they deal 1 damage to the player to their left.
+1418|At the start of the turn, the active player may gain +1 treasure.
+1419|This room can be attacked.
+1420|When an attack is declared on this, each non-active player rolls-
+1421|4-6: They must make an attack roll against this after each attack roll the active player makes this attack.
+1422|Rewards: Each player gains +1 treasure
+1423|Note each goal as players complete them.
+1424|This room can't be put into discard till 4 goals are completed.
+1425|1. Play 5 loot cards. 2. Kill 3 monsters. 3. Give at least 6¢ to another player at one time. 4. Purchase 3 times. 5. Roll a 6 three times.
+1426|When 4 goals are completed, each player gains +2 treasure.
+1427|Each character is named Isaac, and each item has "↷: Choose a dice roll. Its controller rerolls it" and eternal and loses all other abilities.
+1428|At the start of each turn, put a counter on this. This turn, shop items the active player purchases cost 2¢ less for each counter on this and they must purchase a shop item if able.
+1429|Shop slots don't refill while this has a counter on it.
+1430|This can't be put into discard till the shop is empty.
+1431|Each time a monster dies, the active player gains ¢ equal to its HP.
+1432|Each ↷ ability on an item or character becomes a $ ability with "$: Pay 3¢:".
+1433|Each time this takes damage, gain 4¢ or loot 1, then you may cancel your attack on this.
+1434|Each time an attack is declared, each non-active player teams up with the attacking player.
+1435|If a non-active player kills a monster, they also gain its rewards.
+1436|When this enters play, choose a card outside the game named Soul of Guppy. It becomes an active bonus soul.
+1437|↷: Look at the top 5 cards of the treasure deck. You may gain up to 1 Guppy item from among them. Put the rest on the bottom of the deck in a random order.
+1438|As this enters play, dig through the monster deck for two boss monsters. Expand monster slots by 2 and put them in the new slots. Put an indomitable counter on each of them.
+1439|Each time a player rolls a 2 or 4, they choose two monsters with indomitable. Deal damage to the second equal to the AT of the first.
+1440|As each turn starts, the active player rolls-
+1441|1-3: If the active player doesn't have a doodle counter on them, put a doodle counter on them. Otherwise, remove a doodle counter from them.
+1442|If a player with a doodle counter on them would roll a dice, they flip a coin instead. If the coin lands on tails, the result of the roll is 1, then add 1 to the timer. If the coin lands on heads, the result of the roll is 6. Then, if the coin has landed on heads twice in a row for that player, remove a doodle counter from them.
+1443|$: Add 1 to the timer: Remove an eraser counter from up to 2 items.
+1444|As each turn starts, if the active player doesn't have a doodle counter on them, they roll-
+1445|1-3: Put a doodle counter on the active player.
+1446|$: Add 1 to the timer: Remove an eraser counter from an item.
+1447|If a player with a doodle counter on them would roll a dice, they flip a coin instead. If the coin lands on tails, the result of the roll is 1, then add 1 to the timer. If the coin lands on heads, the result of the roll is 6. Then, if the coin has landed on heads three times in a row for that player, remove a doodle counter from them.
+1448|If a player with a doodle counter on them would roll a dice, they flip a coin instead. If the coin lands on tails, the result of the roll is 1, then put a sketch counter on them. If the coin lands on heads, the result of the roll is 6. Then, if the coin has landed on heads twice in a row for that player, remove a doodle counter from them.
+1449|$: Put a sketch counter on yourself: Remove an eraser counter from an item.
+1450|(+1 trophy)
+1451|While the number of souls controlled by all players is less than 6, this can't be attacked or take damage.
+1452|At the start of each turn, if there are less than 2 minions in play, put a Blank Canvas in a minion slot.
+1453|Each time a minion dies, subtract 1 from the timer.
+1454|At the end of each turn, the active player rolls-
+1455|4-6: Put an eraser counter on a random item without an eraser counter controlled by a player. It loses all abilities except eternal for as long as it has an eraser counter on it.
+1456|While the number of souls controlled by all players is less than 8, this can't be attacked or take damage.
+1457|Each player gives a character card and an eternal item they control to the player to their right.
+1458|Each time this takes damage, it deals 1 damage to a player of the active player's choosing.
+1459|When this is put in a monster slot or dies, it deals 2 damage to a non-active player chosen at random.
+1460|Each time you deal damage to a monster, gain +1 AT till end of turn.
+1461|You may change the result of your first attack roll each turn to a 5.
+1462|When this dies, choose a player. They skip their next turn.
+1463|↷: Choose a deactivated item. It doesn't recharge at the start of its controller's next turn.
+1464|Starting item:
+1465|Pink Proglottid
+1466|↷: Put an egg counter on or remove one from a player or monster.
+1467|4-6: This becomes a copy of another non-eternal item till end of turn.
+1468|(This card becomes an item under your control when it resolves.)
+1469|When this dies, put an egg counter on the active player.
+1470|When a player with an egg counter on them dies, if this is in discard, remove all egg counters from them, then the active player puts this in a monster slot not being attacked.
+1471|At the start or end of your turn, you may put an egg counter on a player or monster without an egg counter on them.
+1472|Each time player or monster dies, for each egg counter on them, each player without an egg counter on them gains 2¢. Remove all egg counters from the dead player or monster.
+1473|Players with egg counters can be attacked and have 4+ DC.
+1474|When a player with an egg counter dies, remove all egg counters from them and the player who killed them loots 1.
+1475|Players and monsters with egg counters have +1 AT for each egg counter on them.
+1476|When a player or monster dies, remove all egg counters from them.
+1477|Each time a player declares an attack, put a counter on this.
+1478|This has +1 DC and +1 AT for each counter on it.
+1479|At the start of each turn, if this has 6+ counters, this and the active player die.
