@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#5a1f4e">
+<title>Dinosaur Island en español</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icono.svg"><link rel="apple-touch-icon" href="icono.png">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<main>
+<section id="buscar">
+  <header id="portada"><a href="../">‹ Juegos</a><h1>Dinosaur Island</h1><p>Cartas, losetas y reglas en español</p></header>
+  <div class="barra"><input id="q" type="search" placeholder="Nombre en inglés o español…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Buscar carta o loseta">
+  <div id="filtros" class="chips"></div></div>
+  <p id="cuenta" class="tenue"></p><div id="lista"></div><button id="mas" class="sec" hidden>Ver más</button>
+</section>
+<section id="escanear" hidden>
+  <h2>Escanear</h2>
+  <div class="seg" id="formas" role="group" aria-label="Qué vas a escanear"><button data-fo="0" aria-pressed="true">Loseta o especialista</button><button data-fo="1" aria-pressed="false">Objetivo o giro</button><button data-fo="2" aria-pressed="false">Dinosaurio</button></div>
+  <div id="visor"><video id="video" playsinline muted></video><div id="marco"></div><p id="aviso">Toca «Encender cámara»</p></div>
+  <div class="fila"><button id="camara">Encender cámara</button></div>
+  <p class="tenue">Haz calzar los bordes con el marco. Reconoce la versión en inglés y la española. Si no la abre sola, toca la correcta aquí abajo.</p>
+  <div id="cands"></div>
+</section>
+<section id="jugar" hidden></section>
+<section id="guia" hidden></section>
+</main>
+<nav>
+<button data-v="buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.500 15.500 5.500 5.500"/></svg>Buscar</button>
+<button data-v="escanear"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V4h4M17 4h4v4M21 16v4h-4M7 20H3v-4"/><path d="M8 7h6l2 2v8H8z"/></svg>Escanear</button>
+<button data-v="jugar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 6 1.500 1.500L8 5M4 12.500 5.500 14 8 11.500M4 19l1.500 1.500L8 18M12 6.500h8M12 13h8M12 19.500h8"/></svg>Jugar</button>
+<button data-v="guia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14"/></svg>Guía</button>
+</nav>
+<dialog id="ficha"></dialog>
+<script src="guia.js"></script><script src="jugar.js"></script><script src="app.js"></script>
+</body></html>

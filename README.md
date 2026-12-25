@@ -4,15 +4,16 @@ Ayudas no oficiales, hechas por fans, para jugar en español juegos de mesa con 
 
 - `docs/`: la web, que GitHub Pages publica tal cual. `docs/index.html` es la portada.
 - `docs/four-souls/`: *The Binding of Isaac: Four Souls*.
-- `herramientas/four-souls/`: traducciones y scripts que generan sus datos.
+- `docs/dinosaur-island/`: *Dinosaur Island*.
+- `herramientas/`: por juego, las traducciones y los scripts que generan sus datos.
 
 **Probar en el PC:** `python -m http.server 8000 -d docs` y abrir `http://localhost:8000`. En el teléfono, la cámara exige https.
 
 ## Agregar otro juego
 
 1. Crea `docs/nombre-del-juego/` con su propio `index.html`, `manifest.json` y `sw.js`. Puedes partir de una copia de Four Souls.
-2. Usa nombres propios para las cachés de `sw.js` y las claves de `localStorage` (Four Souls usa `cuatro-almas-` y `fs`), para que los juegos no se mezclen.
-3. Agrega su tarjeta en `docs/index.html`.
+2. Usa nombres propios para las cachés de `sw.js` y las claves de `localStorage` (Four Souls usa `cuatro-almas-` y `fs`; Dinosaur Island, `dino-island-` y `di`), para que los juegos no se mezclen.
+3. Agrega su tarjeta en `docs/index.html` y, en `docs/sw.js`, sus imágenes y un número de versión nuevo.
 
 ## Four Souls
 
@@ -33,4 +34,14 @@ Ayudas no oficiales, hechas por fans, para jugar en español juegos de mesa con 
 
 `manual.js` tiene la guía completa, un bloque por capítulo; `guia.js`, la guía rápida. En el manual, `K(número, 'pie')` muestra la carta `img/número.webp`. Al publicar cambios grandes, sube el número de versión al comienzo de `sw.js`.
 
-Tipografías: Londrina Solid y Nunito, de Google Fonts (licencia OFL).
+## Dinosaur Island
+
+**Corregir una traducción:** cambia el texto en `herramientas/dinosaur-island/cartas.py` y, desde esa carpeta, ejecuta `python scripts/publicar.py CARPETA`. Rehace `datos.json`, `idx.bin` e `img/` (necesita Pillow, numpy y opencv).
+
+`CARPETA` se crea con `python scripts/extraer.py "…/Tabletop Simulator/Mods" CARPETA`, que saca las imágenes de los mods 2046639485 (inglés) y 2042665650 (español). Hay que haberlos abierto antes en Tabletop Simulator. Las 16 cartas de solitario solo están en inglés; su traducción es propia.
+
+**Escáner:** `escaner.js` compara la carta entera y, en objetivos y solitario, además el texto y la barra de duración, porque el resto del dibujo es igual. Si cambias las cajas o las rejillas, cámbialas también en `publicar.py`. `simular.py` y `probar_escaner.js` miden los aciertos.
+
+**Guía y ayudas:** `guia.js` tiene un bloque por capítulo; `jugar.js`, la ronda paso a paso, la fuga y la puntuación. Al publicar cambios grandes, sube la versión en `sw.js`.
+
+Tipografías: Londrina Solid, Nunito, Bungee y Bungee Inline, de Google Fonts (licencia OFL).
